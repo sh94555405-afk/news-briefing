@@ -1,156 +1,376 @@
 {
-  "updatedAt": "2026-12-26T05:03:10.619Z",
-  "updatedAtKST": "2026-12-26 14:03 KST",
+  "updatedAt": "2026-12-26T12:38:42.721Z",
+  "updatedAtKST": "2026-12-26 21:38 KST",
   "count": 100,
   "articles": [
     {
-      "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
-      "desc": "코리아 디스카운트 여파 보통주만 보면 이미 역전 하이닉스도 ADR대로면 시총 1200조 이미 돌파삼성전자와 마이크론이 시가총액 경쟁을 벌이고 있다. 영업이익은 삼성전자가 2배가량 ..",
-      "link": "https://www.mk.co.kr/news/stock/12243168",
-      "pubDate": "2026-12-26T04:59:03.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "코리아 디스카운트 여파 보통주만 보면 이미 역전 하이닉스도 ADR대로면 시총 1200조 이미 돌파삼성전자와 마이크론이 시가총액 경쟁을 벌이고 있",
-      "importance": 5
-    },
-    {
-      "title": "“살려주세요” 외쳤다가…日 지자체가 내민 ‘청구서’에 깜짝",
-      "desc": "“괜찮아요? 헬기 탔으니까 조금만 더 힘내세요” 구조 헬기가 후지산 정상 근처를 맴돌다 조난객을 발견했다. 통제 기간 때 후지산에 몰래 들어갔다가 사고를 당한 것이다. 26일 YT..",
-      "link": "https://www.mk.co.kr/news/world/12243167",
-      "pubDate": "2026-12-26T04:53:22.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "“괜찮아요? 헬기 탔으니까 조금만 더 힘내세요” 구조 헬기가 후지산 정상 근처를 맴돌다 조난객을 발견했다. 통제 기간 때 후지산에 몰래 들어갔다",
-      "importance": 5
-    },
-    {
-      "title": "5분 뛰기도 힘들던 152kg男…10개월 만에 54kg 뺀 비결",
+      "title": "'와인 바꿔치기' 논란에 유튜브 접더니…돌아온 안성재 첫마디",
       "desc": "",
-      "link": "https://www.hankyung.com/article/2026122630767",
-      "pubDate": "2026-12-26T04:46:05.000Z",
+      "link": "https://www.hankyung.com/article/2026122632887",
+      "pubDate": "2026-12-26T12:27:03.000Z",
       "source": "한국경제",
       "cat": "경제",
       "summary": "",
       "importance": 5
     },
     {
-      "title": "[속보] 이 대통령 “국힘에 필리버스터 철회 간곡히 요청”",
-      "desc": "[속보] 이 대통령 “국힘에 필리버스터 철회 간곡히 요청”",
-      "link": "https://www.mk.co.kr/news/business/12243165",
-      "pubDate": "2026-12-26T04:37:58.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "[속보] 이 대통령 “국힘에 필리버스터 철회 간곡히 요청”",
-      "importance": 5
-    },
-    {
-      "title": "지방은 가볼 곳 없나…외국인 67% 수도권에 갇힌 한국 관광 현실",
-      "desc": "한국관광학회·PATA 내년 관광 전략 발표 방한 외국인 2000만 돌파, 지방 분산 시급 외국인 관광객 67.3%, 수도권에만 집중돼 관광 7대 트렌드와 K-관광 8대 전략 제시 ..",
-      "link": "https://www.mk.co.kr/news/culture/12243164",
-      "pubDate": "2026-12-26T04:30:34.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "한국관광학회·PATA 내년 관광 전략 발표 방한 외국인 2000만 돌파, 지방 분산 시급 외국인 관광객 67.3%, 수도권에만 집중돼 관광 7대",
-      "importance": 5
-    },
-    {
-      "title": "“설명 못할 현상들”…서해 ‘별 모양’ UFO 본 美 국방부 의견 보니",
-      "desc": "트럼프 기밀 해제 지시 ‘15초 영상’ 일반 공개 미군 적외선 센서에 꼭짓점 6개 별 모양 포착지난해 1월 한반도 서해상에서 포착된 ‘꼭짓점 6개 별 모양’의 미확인 이상현상(U..",
-      "link": "https://www.mk.co.kr/news/society/12243162",
-      "pubDate": "2026-12-26T04:22:42.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "트럼프 기밀 해제 지시 ‘15초 영상’ 일반 공개 미군 적외선 센서에 꼭짓점 6개 별 모양 포착지난해 1월 한반도 서해상에서 포착된 ‘꼭짓점 6",
-      "importance": 5
-    },
-    {
-      "title": "[부음] 한현정(매경AX 스타투데이 차장) 씨 시조부상",
-      "desc": "■홍성관 씨 별세, 한현정(매경AX 스타투데이 차장) 씨 시조부상, 하희숙 씨 남편상, 홍흥기·홍석기·홍영희 씨 부친상, 남명숙·김한숙·구경희 씨 시부상, 유재호 씨 빙부상, 홍석..",
-      "link": "https://www.mk.co.kr/news/society/12243161",
-      "pubDate": "2026-12-26T04:16:41.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "■홍성관 씨 별세, 한현정(매경AX 스타투데이 차장) 씨 시조부상, 하희숙 씨 남편상, 홍흥기·홍석기·홍영희 씨 부친상, 남명숙·김한숙·구경희 ",
-      "importance": 5
-    },
-    {
-      "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
-      "desc": "전체 2507개 중 1935 종목 예금 금리 밑돌아 코스피 25% 올라도 개별 종목 평균 7%↓ 대형 주도주 쏠림에 종목별 투자 성과 희비올해 코스피가 연초 대비 25% 가까이 상..",
-      "link": "https://www.mk.co.kr/news/stock/12243159",
-      "pubDate": "2026-12-26T04:15:20.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "전체 2507개 중 1935 종목 예금 금리 밑돌아 코스피 25% 올라도 개별 종목 평균 7%↓ 대형 주도주 쏠림에 종목별 투자 성과 희비올해 ",
-      "importance": 5
-    },
-    {
-      "title": "\"굴 안 먹어도 안심 못 한다\"…노로바이러스 환자 7주째 증가",
+      "title": "1256회 로또 1등 15명…당첨금 각 20.1억원",
       "desc": "",
-      "link": "https://www.hankyung.com/article/2026122630607",
-      "pubDate": "2026-12-26T04:09:17.000Z",
+      "link": "https://www.hankyung.com/article/2026122632867",
+      "pubDate": "2026-12-26T12:14:29.000Z",
       "source": "한국경제",
       "cat": "경제",
       "summary": "",
       "importance": 5
     },
     {
-      "title": "“GTA도 아니고 무슨”…차 내부 절도하려던 40대, 발각되자 도주",
-      "desc": "길가에 주차된 차량에서 금품을 훔치려다가 발각되자 도주한 40대가 경찰에 붙잡혔다. 26일 부산 동래경찰서에 따르면 경찰은 절도미수 혐의를 받는 40대 A씨를 현행범으로 체포해 조..",
-      "link": "https://www.mk.co.kr/news/society/12243158",
-      "pubDate": "2026-12-26T04:03:29.000Z",
+      "title": "“요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수",
+      "desc": "북러 의료분야 협력 가속 전문의 6명 극동연방대 3개월 연수북한이 군사협력에 이어 보건의료 분야에서도 러시아와의 협력을 가속하고 있다. 26일 연합뉴스에 따르면 북한 주재 러시아대..",
+      "link": "https://www.mk.co.kr/news/society/12243369",
+      "pubDate": "2026-12-26T12:12:15.000Z",
       "source": "매일경제",
       "cat": "경제",
-      "summary": "길가에 주차된 차량에서 금품을 훔치려다가 발각되자 도주한 40대가 경찰에 붙잡혔다. 26일 부산 동래경찰서에 따르면 경찰은 절도미수 혐의를 받는",
+      "summary": "북러 의료분야 협력 가속 전문의 6명 극동연방대 3개월 연수북한이 군사협력에 이어 보건의료 분야에서도 러시아와의 협력을 가속하고 있다. 26일 ",
       "importance": 5
     },
     {
-      "title": "“동북공정·역사왜곡 본격화?”…中 대학들, 고구려·발해 연구소 잇단 개설",
-      "desc": "SCMP “변경지역 역사연구, 문화안보에 기여”중국 동북 지역의 두 대학이 최근 잇달아 고구려·발해를 연구하는 센터를 개설해 한국과의 동북공정·역사왜곡 논란이 우려된다. 26일 홍..",
-      "link": "https://www.mk.co.kr/news/society/12243157",
-      "pubDate": "2026-12-26T04:02:09.000Z",
+      "title": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’",
+      "desc": "2등 보너스 번호 ‘28’로또복권 운영사 동행복권은 제1256회 로또복권 추첨에서 ‘9, 10, 15, 21, 23, 40’이 1등 당첨번호로 뽑혔다고 26일 밝혔다. 2등 보너스..",
+      "link": "https://www.mk.co.kr/news/society/12243363",
+      "pubDate": "2026-12-26T12:01:34.000Z",
       "source": "매일경제",
       "cat": "경제",
-      "summary": "SCMP “변경지역 역사연구, 문화안보에 기여”중국 동북 지역의 두 대학이 최근 잇달아 고구려·발해를 연구하는 센터를 개설해 한국과의 동북공정·",
+      "summary": "2등 보너스 번호 ‘28’로또복권 운영사 동행복권은 제1256회 로또복권 추첨에서 ‘9, 10, 15, 21, 23, 40’이 1등 당첨번호로 ",
       "importance": 5
     },
     {
-      "title": "정점식, 李에 \"탄핵엔 침묵하며 필버 중단 요구…염치없다\"",
+      "title": "日 여행 밥 먹듯이 가는 한국인들…요즘 눈독 들이는 '이곳' [신용현의 트래블랩]",
       "desc": "",
-      "link": "https://www.hankyung.com/article/2026122630567",
-      "pubDate": "2026-12-26T04:00:10.000Z",
+      "link": "https://www.hankyung.com/article/202612240395g",
+      "pubDate": "2026-12-26T12:00:02.000Z",
       "source": "한국경제",
       "cat": "경제",
       "summary": "",
       "importance": 5
     },
     {
-      "title": "\"평생 함께하자\"더니 손절 통보…나이키의 속내 알고 보니 [김소연의 얼굴전략]",
+      "title": "\"대학생 비판 직시해야\"…이언주, 민주당 향해 쓴소리",
       "desc": "",
-      "link": "https://www.hankyung.com/article/202612240829g",
-      "pubDate": "2026-12-26T04:00:01.000Z",
+      "link": "https://www.hankyung.com/article/2026122632777",
+      "pubDate": "2026-12-26T11:41:33.000Z",
       "source": "한국경제",
       "cat": "경제",
       "summary": "",
       "importance": 5
     },
     {
-      "title": "“꼼수 정부와 전면전, 경제독재에서 국민 지키겠다”…투사로 변신한 한국은행 박사님들 [이번주인공]",
-      "desc": "한국은행 지방이전 통보에… 강력반발 선봉에 선 강영대 노조위원장정부가 제2차 공공기관 지방이전 계획에 한국은행을 포함하자 후폭풍이 거세게 불고 있습니다. 한은 노조는 “무자본특수법..",
-      "link": "https://www.mk.co.kr/news/society/12243156",
-      "pubDate": "2026-12-26T03:46:20.000Z",
+      "title": "편의점서 쓰러진 외국인 여성…점주가 심폐소생술로 살렸다",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/2026122632737",
+      "pubDate": "2026-12-26T11:33:17.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "엎친데 덮친 민주콩고…에볼라 창궐 와중에 곳곳 무력 분쟁",
+      "desc": "방역 차질에 사망자 7000명 넘어 반군 공격에 접촉자 추적 어려움콩고민주공화국(민주콩고)에서 에볼라 누적 사망자가 7000명을 넘어섰다. 정부군과 반군의 무력 충돌이 이어지면서 ..",
+      "link": "https://www.mk.co.kr/news/world/12243312",
+      "pubDate": "2026-12-26T11:30:06.000Z",
       "source": "매일경제",
       "cat": "경제",
-      "summary": "한국은행 지방이전 통보에… 강력반발 선봉에 선 강영대 노조위원장정부가 제2차 공공기관 지방이전 계획에 한국은행을 포함하자 후폭풍이 거세게 불고 ",
+      "summary": "방역 차질에 사망자 7000명 넘어 반군 공격에 접촉자 추적 어려움콩고민주공화국(민주콩고)에서 에볼라 누적 사망자가 7000명을 넘어섰다. 정부",
       "importance": 5
     },
     {
-      "title": "부동산 40억 갖고도 은퇴 못 한다?…세무사의 현실 조언",
+      "title": "초속 22.3m 강풍 분 부산…신호등 추락·가로수 전도 등 피해",
       "desc": "",
-      "link": "https://www.hankyung.com/article/2026122630507",
-      "pubDate": "2026-12-26T03:41:16.000Z",
+      "link": "https://www.hankyung.com/article/2026122632667",
+      "pubDate": "2026-12-26T11:20:53.000Z",
       "source": "한국경제",
       "cat": "경제",
       "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "할리우드 전설의 반전 이력…클린트 이스트우드는 부동산 거물이었다 - 아시아경제",
+      "desc": "할리우드 전설의 반전 이력…클린트 이스트우드는 부동산 거물이었다 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14bmJPYjJTR3Mtd2N2UHM5RDNWdE9felA2SG0tWHZuRlNlS29wVVlDdnQ4SnE4cWhWUnlvdFl4RGJHUGhvVlg2RUFJNFNaZ1F1NGg4bVkxRThPTjBjMXJ0Vw?oc=5",
+      "pubDate": "2026-12-26T11:19:47.000Z",
+      "source": "Google 부동산",
+      "cat": "부동산",
+      "summary": "할리우드 전설의 반전 이력…클린트 이스트우드는 부동산 거물이었다 아시아경제",
+      "importance": 5
+    },
+    {
+      "title": "“100년 만에 독일 추월”…영국, 2044년 유럽 최대 경제국 되나",
+      "desc": "독일, 제조업 부진·고령화 늪에 뒷걸음 영국보다 빠른 인구 고령화 영향 한몫 “인도 5년 내 獨 제치고 세계 3위 경제대국”영국이 독일을 제치고 2044년 유럽 최대 경제국으로 등..",
+      "link": "https://www.mk.co.kr/news/world/12243297",
+      "pubDate": "2026-12-26T11:17:17.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "독일, 제조업 부진·고령화 늪에 뒷걸음 영국보다 빠른 인구 고령화 영향 한몫 “인도 5년 내 獨 제치고 세계 3위 경제대국”영국이 독일을 제치고",
+      "importance": 5
+    },
+    {
+      "title": "BTS 돌아온 해에 무슨 일이…1위 일본마저 제친 중국의 화력 [김수영의 연계소문]",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/202612240663H",
+      "pubDate": "2026-12-26T11:14:24.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "“‘잘하고 있다’고 한 번 더 말해줄걸”…세남매 빈소엔 서글픈 울음 소리만",
+      "desc": "어머니, 아이들 사진 닦으며 오열 친구·교사도 마지막 인사26일 오전 전남광주 장흥군 장흥읍 한 장례식장에 마련된 삼남매의 임시분향소에는 눈물이 가득했다. 연합뉴스에 따르면 국화꽃..",
+      "link": "https://www.mk.co.kr/news/society/12243284",
+      "pubDate": "2026-12-26T11:08:29.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "어머니, 아이들 사진 닦으며 오열 친구·교사도 마지막 인사26일 오전 전남광주 장흥군 장흥읍 한 장례식장에 마련된 삼남매의 임시분향소에는 눈물이",
+      "importance": 5
+    },
+    {
+      "title": "인천대, 학생총회에 '유담 교수 특혜 임용 의혹' 규탄안 상정",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/2026122632507",
+      "pubDate": "2026-12-26T11:00:13.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/202612241656i",
+      "pubDate": "2026-12-26T11:00:02.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "“요즘 다이어리 누가 쓰냐고요?”…잘 팔리는 다이어리 따로 있다는데",
+      "desc": "취향대로 구성하는 제품 인기 다이어리 꾸미기 소품 판매 2배 판촉물 업체는 개인 판매 활로 을지로 매장 SNS ‘핫플’ 뜨기도연말마다 기업들이 로고를 찍어 판촉용 다이어리를 나눠주..",
+      "link": "https://www.mk.co.kr/news/business/12243273",
+      "pubDate": "2026-12-26T10:59:49.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "취향대로 구성하는 제품 인기 다이어리 꾸미기 소품 판매 2배 판촉물 업체는 개인 판매 활로 을지로 매장 SNS ‘핫플’ 뜨기도연말마다 기업들이 ",
+      "importance": 5
+    },
+    {
+      "title": "차량 고립에 하늘길·뱃길 막혀…전남광주 덮친 폭설",
+      "desc": "광주공항 출발 항공편 12편 결항 여객선 34개 항로 통제 함평·영광 대설경보 27일에도 눈·영하 9도 강추위성탄절 연휴 전남광주에 이틀째 많은 눈이 내리면서 차량이 눈길에 고립되..",
+      "link": "https://www.mk.co.kr/news/society/12243243",
+      "pubDate": "2026-12-26T10:38:08.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "광주공항 출발 항공편 12편 결항 여객선 34개 항로 통제 함평·영광 대설경보 27일에도 눈·영하 9도 강추위성탄절 연휴 전남광주에 이틀째 많은",
+      "importance": 5
+    },
+    {
+      "title": "성탄 선물 사러 간 사이 삼남매 참변…장흥군, 부모 생계 지원",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/2026122632317",
+      "pubDate": "2026-12-26T10:31:23.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "충남 보령 도서에 대설주의보…천안 등 8곳 한파주의보 유지",
+      "desc": "기상청은 26일 오후 7시 10분을 기해 보령도서에 대설주의보를 발효한다고 밝혔다. 대설주의보는 24시간 동안 눈이 5㎝ 이상 쌓일 것으로 예측될 때 내려진다. 눈길 운전이나 보행..",
+      "link": "https://www.mk.co.kr/news/society/12243236",
+      "pubDate": "2026-12-26T10:31:08.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "기상청은 26일 오후 7시 10분을 기해 보령도서에 대설주의보를 발효한다고 밝혔다. 대설주의보는 24시간 동안 눈이 5㎝ 이상 쌓일 것으로 예측",
+      "importance": 5
+    },
+    {
+      "title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장 - 파이낸셜뉴스",
+      "desc": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVSGxFSGJqS29TcG43UmliZHUybHVtOVBYTjJqeEJNY3dqSmxLY29fNDBoYS1pVGVENzJwdVVxVERmV3dFeER6WUN1ZUpnQnpFaERJdGZvaFJsZw?oc=5",
+      "pubDate": "2026-12-26T10:28:44.000Z",
+      "source": "Google 부동산",
+      "cat": "부동산",
+      "summary": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장 파이낸셜뉴스",
+      "importance": 5
+    },
+    {
+      "title": "[부음] 황호경(연세의료원 미디어홍보센터 소장)씨 부친상",
+      "desc": "▲황치호 씨 별세, 황원경(상상인증권 상무)·황세경(충남외국인주민통합지원콜센터 팀장)·황호경(세브란스병원 간담췌외과 교수) 씨 부친상, 박수진·양순임·이희령 씨 시부상 = 26일,..",
+      "link": "https://www.mk.co.kr/news/society/12243233",
+      "pubDate": "2026-12-26T10:11:16.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "▲황치호 씨 별세, 황원경(상상인증권 상무)·황세경(충남외국인주민통합지원콜센터 팀장)·황호경(세브란스병원 간담췌외과 교수) 씨 부친상, 박수진·",
+      "importance": 5
+    },
+    {
+      "title": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/202612263227i",
+      "pubDate": "2026-12-26T10:01:38.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/202612236634g",
+      "pubDate": "2026-12-26T09:49:35.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "잇단 교통사고에 차량 수십대 고립…제주 대설·한파에 피해 속출",
+      "desc": "제주에 강풍과 대설, 한파가 이어지면서 이틀간 관련 피해 신고가 잇따르고 있다. 26일 연합뉴스에 따르면 제주도 소방안전본부는 지난 25일 오전 10시부터 이날 오후 5시까지 접수..",
+      "link": "https://www.mk.co.kr/news/society/12243223",
+      "pubDate": "2026-12-26T09:15:02.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "제주에 강풍과 대설, 한파가 이어지면서 이틀간 관련 피해 신고가 잇따르고 있다. 26일 연합뉴스에 따르면 제주도 소방안전본부는 지난 25일 오전",
+      "importance": 5
+    },
+    {
+      "title": "국회서 대법원장 탄핵 반대 집회…한동훈 “이재명 대통령이 결자해지해야” - 강원일보",
+      "desc": "국회서 대법원장 탄핵 반대 집회…한동훈 “이재명 대통령이 결자해지해야” 강원일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBON2otWEd2RWJIdXBSS1hTaXhJLUJDdkFPY3Vid2JXRHc2WElFX2NETXc2OWItLW1TZzNUTWhBYnRTRlhOanhSR1RGVmdzR3Rva2pfVVpHNy1Jbm8?oc=5",
+      "pubDate": "2026-12-26T09:03:05.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "국회서 대법원장 탄핵 반대 집회…한동훈 “이재명 대통령이 결자해지해야” 강원일보",
+      "importance": 5
+    },
+    {
+      "title": "정년 늘어난다고 월급 계산해 봤더니…3000만원 가른 '이것' [김대영의 노무스쿨]",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/202612241001g",
+      "pubDate": "2026-12-26T09:00:05.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/202612241208i",
+      "pubDate": "2026-12-26T09:00:03.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
+      "desc": "",
+      "link": "https://www.hankyung.com/article/202612262914i",
+      "pubDate": "2026-12-26T09:00:03.000Z",
+      "source": "한국경제",
+      "cat": "경제",
+      "summary": "",
+      "importance": 5
+    },
+    {
+      "title": "한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회 - 한국일보",
+      "desc": "한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회 한국일보",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ubTZRaXVYX0s5Skt1V0RJekVGamV6YjJzNXNMVk11aTZxZHlzS0doMGxzbGVTNExQVW9zS04xSEVXR3VOei1MT3VtMEtSNF9XWGFubDNza1dzampWU3lsRjN2b3kxWUo1dnRzTDdR0gFzQVVfeXFMUDg0cUdCeXVmZXR4MUhjSWZWV3FHRENHeEN2cXBaOHlwUGxsa3MtWU9scTNFcXU5ZlpBY0plUW5KWnBqdFdvOVNHQUsxNXJtdW8ybVhvdHFaTVAzdGdlSGlCWVJjWVVVQnFteVZZSkpKeVhEYw?oc=5",
+      "pubDate": "2026-12-26T08:47:00.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회 한국일보",
+      "importance": 5
+    },
+    {
+      "title": "冬장군 일요일도 온다…아침 최저 영하 16도·수도권 최대 7㎝ 눈",
+      "desc": "아침 최저 -16~-4도 낮 최고 -4~3도 “빙판길·도로 살얼음 유의해야”일요일인 27일은 전국에 강추위가 이어지는 가운데 곳곳에 비나 눈이 내리겠다. 26일 기상청에 따르면 2..",
+      "link": "https://www.mk.co.kr/news/society/12243220",
+      "pubDate": "2026-12-26T08:41:33.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "아침 최저 -16~-4도 낮 최고 -4~3도 “빙판길·도로 살얼음 유의해야”일요일인 27일은 전국에 강추위가 이어지는 가운데 곳곳에 비나 눈이 ",
+      "importance": 5
+    },
+    {
+      "title": "성탄절 밤 화물차 들이받고 줄행랑…사고 차량 주인 알고 보니",
+      "desc": "성탄절 밤 시간대 전북 군산시에서 발생한 물피도주 사고를 두고 경찰이 사고를 낸 차량 소유주인 현직 경찰관을 불러 조사하고 있다. 군산경찰서는 도로교통법 위반(사고 후 미조치) 혐..",
+      "link": "https://www.mk.co.kr/news/society/12243218",
+      "pubDate": "2026-12-26T08:33:13.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "성탄절 밤 시간대 전북 군산시에서 발생한 물피도주 사고를 두고 경찰이 사고를 낸 차량 소유주인 현직 경찰관을 불러 조사하고 있다. 군산경찰서는 ",
+      "importance": 5
+    },
+    {
+      "title": "“신호등 꺾이고 간판 쓰러지고”…강풍 위력에 부산 ‘휘청’",
+      "desc": "해운대 공사장 펜스 파손에 보행로 통제 체감온도 영하 10도부산에 강풍을 동반한 한파가 몰아치면서 도로 신호등이 꺾여 떨어지고 나무가 쓰러지는 등 피해가 속출했다. 26일 연합뉴..",
+      "link": "https://www.mk.co.kr/news/society/12243217",
+      "pubDate": "2026-12-26T08:27:01.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "해운대 공사장 펜스 파손에 보행로 통제 체감온도 영하 10도부산에 강풍을 동반한 한파가 몰아치면서 도로 신호등이 꺾여 떨어지고 나무가 쓰러지는 ",
+      "importance": 5
+    },
+    {
+      "title": "“이리 가면 끌려내려 올 것”…李대통령이 탄핵 취소 직접 말하라는 한동훈",
+      "desc": "이재명 대통령과 더불어민주당에 조희대 대법원장 탄핵 취소를 요구하는 집회가 26일 국회에서 다시 열렸다. 연합뉴스에 따르면 시민단체 사법파괴저지국민행동은 이날 오후 2시 서울 영등..",
+      "link": "https://www.mk.co.kr/news/politics/12243215",
+      "pubDate": "2026-12-26T08:10:02.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "이재명 대통령과 더불어민주당에 조희대 대법원장 탄핵 취소를 요구하는 집회가 26일 국회에서 다시 열렸다. 연합뉴스에 따르면 시민단체 사법파괴저지",
+      "importance": 5
+    },
+    {
+      "title": "“보험 설계사 바뀌더니 신경을 안쓰네요”…수수료 바꾸면 ‘고아계약’ 줄어들까",
+      "desc": "보험에 가입한 뒤 담당 설계사가 회사를 옮기거나 일을 그만둔다면 어떨까. 보험계약은 유지되지만 제대로 관리받지 못하는 이른바 ‘고아계약’이 될 수 있다. 내년부터 보험 판매수수료를..",
+      "link": "https://www.mk.co.kr/news/economy/12243213",
+      "pubDate": "2026-12-26T08:02:45.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "보험에 가입한 뒤 담당 설계사가 회사를 옮기거나 일을 그만둔다면 어떨까. 보험계약은 유지되지만 제대로 관리받지 못하는 이른바 ‘고아계약’이 될 ",
+      "importance": 5
+    },
+    {
+      "title": "\"땅 사서 그대로 보존\"…명배우 이스트우드의 부동산 사업 재조명 - 연합뉴스TV",
+      "desc": "\"땅 사서 그대로 보존\"…명배우 이스트우드의 부동산 사업 재조명 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vYksxbXd4OGljV1VTR2tzcjc0MVRHOWIxUmQxQ2RsWkZ2WUJmV25IaWQtVk9WdGxUS3UwZndIdE8weExKaGtIbm9QM0JoOE9SbHY3RzhLaTcybGx3WmZJT0I5SlJBb28?oc=5",
+      "pubDate": "2026-12-26T06:10:00.000Z",
+      "source": "Google 부동산",
+      "cat": "부동산",
+      "summary": "\"땅 사서 그대로 보존\"…명배우 이스트우드의 부동산 사업 재조명 연합뉴스TV",
+      "importance": 5
+    },
+    {
+      "title": "[IT타임스 주간브리핑] 반도체 설계하는 GPT-에이다·에이전트끼리 협업하는 메타…산업용 AI 진화 - IT타임스",
+      "desc": "[IT타임스 주간브리핑] 반도체 설계하는 GPT-에이다·에이전트끼리 협업하는 메타…산업용 AI 진화 IT타임스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TODdfSHhiVjk2NzlDSFg2d2djZHBSaGwyU3lFNmY1Y3plQXpCNDA5dTYtc1VGSnFKZy1XaGJlNWtQNjZNV0sxeFFvaGdBY256bkhoZ1I0eldCLVRYd0Nrc0hmQzhuRmRH?oc=5",
+      "pubDate": "2026-12-26T05:50:51.000Z",
+      "source": "Google IT",
+      "cat": "IT",
+      "summary": "[IT타임스 주간브리핑] 반도체 설계하는 GPT-에이다·에이전트끼리 협업하는 메타…산업용 AI 진화 IT타임스",
+      "importance": 5
+    },
+    {
+      "title": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美 - 한국경제",
+      "desc": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VGxZT1RiRF9WWnB6VHJ2Qkt5Yl8yam5HOURNQ2hJUGU2ZnJSa2ZXVm9QVlI0Vng1a0xJdzE5cVB0U20tUDhpZk51NmY0T296RENCaU14bFo0UQ?oc=5",
+      "pubDate": "2026-12-26T05:00:02.000Z",
+      "source": "Google 부동산",
+      "cat": "부동산",
+      "summary": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美 한국경제",
       "importance": 5
     },
     {
@@ -164,86 +384,6 @@
       "importance": 5
     },
     {
-      "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/202612240831i",
-      "pubDate": "2026-12-26T03:30:01.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
-      "title": "李 \"핵추진잠수함, 독자기술로 건조 가능…이미 절차 시작\"",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/2026122630477",
-      "pubDate": "2026-12-26T03:23:10.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
-      "title": "어린 시절 해리포터에 푹 빠졌는데…3040 지갑 노린 '마법템'",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/202612262693i",
-      "pubDate": "2026-12-26T03:00:05.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
-      "title": "한 달 놓치면 또 1년 기다려야…180만개 불티난 '이 햄버거' [권용훈의 트렌드워치]",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/202612241589i",
-      "pubDate": "2026-12-26T03:00:03.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
-      "title": "트럼프 일가에 5억달러 베팅했던 '중동 큰손'…돌연 손 뗐다",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/202612262875i",
-      "pubDate": "2026-12-26T03:00:02.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
-      "title": "하루 만에 96% 뛴 美 재생에너지 기업…무슨 일이",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/202612262877i",
-      "pubDate": "2026-12-26T03:00:02.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
-      "title": "\"사업자대출 받아 부동산 매매\"…용도 외 유용 5년여간 1천167건 - 매일경제 마켓",
-      "desc": "\"사업자대출 받아 부동산 매매\"…용도 외 유용 5년여간 1천167건 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xZEtrOWpxWEtuUjcxUjRlS2ZGMDR4SVJGbURWd0RLUUNFUERQbHZHdmVIVTJ5WWUzcllvZFJJSHdNSFZIenMzWlc2RVBIZ19UTXc?oc=5",
-      "pubDate": "2026-12-26T02:48:13.000Z",
-      "source": "Google 부동산",
-      "cat": "부동산",
-      "summary": "\"사업자대출 받아 부동산 매매\"…용도 외 유용 5년여간 1천167건 매일경제 마켓",
-      "importance": 5
-    },
-    {
-      "title": "李 \"부부싸움 해도 살림 부수진 말아야\"…필버 철회 요청",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/2026122630287",
-      "pubDate": "2026-12-26T02:46:15.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
       "title": "김어준의 ‘무지한 대학생들’…민주주의를 말하던 그들의 민낯 - 일요서울i",
       "desc": "김어준의 ‘무지한 대학생들’…민주주의를 말하던 그들의 민낯 일요서울i",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wQWNhVURiSU83RmE1YWlVbzNPemhpUmdmdThqX1RNREtKa1l4R3ROSHc4REF1UFF0V3NmcGFqWlBOZFZkeVdHS0haOXFDRHV2dXJVMEtMUlhDbGFpZjBWSS1jcFJ2YlZHbWFiUHBxMA?oc=5",
@@ -251,76 +391,6 @@
       "source": "Google 정치",
       "cat": "정치",
       "summary": "김어준의 ‘무지한 대학생들’…민주주의를 말하던 그들의 민낯 일요서울i",
-      "importance": 5
-    },
-    {
-      "title": "올해도 일본, 내년엔 짧게 자주…한국인 해외여행 결산 보니",
-      "desc": "항공권 예약·검색 1위 후쿠오카 내년 1~3일 해외여행 검색 49%↑ 외국인은 한국서 더 오래 머문다온라인 여행사(OTA·Online Travel Agency)들이 발표한 트렌드에..",
-      "link": "https://www.mk.co.kr/news/culture/12243154",
-      "pubDate": "2026-12-26T02:42:46.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "항공권 예약·검색 1위 후쿠오카 내년 1~3일 해외여행 검색 49%↑ 외국인은 한국서 더 오래 머문다온라인 여행사(OTA·Online Trave",
-      "importance": 5
-    },
-    {
-      "title": "35조 확정하고도 최대 75조 더?…삼성전자 주주들 '두근' [분석+]",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/2026122630247",
-      "pubDate": "2026-12-26T02:33:54.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
-      "title": "공공기관 이전, 지방 부동산 살릴까…\"아직은 관망, 전세만 올라\" - 아시아경제",
-      "desc": "공공기관 이전, 지방 부동산 살릴까…\"아직은 관망, 전세만 올라\" 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HNFlSckNncWFEdGhtZnhkTmh3UlplMEphQmtTdnBvOHNnZVU3SzFweUo3NlVrRkQwLThMcFhVaDJfc3NBeG92TDl5YnBtWDNQZ3N0SVYxVC12VTV3blpNeg?oc=5",
-      "pubDate": "2026-12-26T02:30:00.000Z",
-      "source": "Google 부동산",
-      "cat": "부동산",
-      "summary": "공공기관 이전, 지방 부동산 살릴까…\"아직은 관망, 전세만 올라\" 아시아경제",
-      "importance": 5
-    },
-    {
-      "title": "크리스마스날에…편의점서 쓰러진 외국인, 점주가 살렸다",
-      "desc": "CU 점주, 신속한 심폐소생술로 구조 점포 안 고객들 119 신고로 함께 도와크리스마스 저녁 편의점에서 의식을 잃고 쓰러진 외국인 여성을 점주가 신속하게 심폐소생술을 실시해 구했다..",
-      "link": "https://www.mk.co.kr/news/business/12243152",
-      "pubDate": "2026-12-26T02:25:35.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "CU 점주, 신속한 심폐소생술로 구조 점포 안 고객들 119 신고로 함께 도와크리스마스 저녁 편의점에서 의식을 잃고 쓰러진 외국인 여성을 점주가",
-      "importance": 5
-    },
-    {
-      "title": "“밤새도록 화장실 들락 날락”…노로바이러스 환자 7주 연속 증가",
-      "desc": "이달 13~19일 노로바이러스 감염증 환자 289명, 전년 동월比 20.4%↑ “어린이집·유치원 위생관리 중요”겨울철 유행하는 노로바이러스 감염증 환자가 7주 연속 증가세를 보이고..",
-      "link": "https://www.mk.co.kr/news/society/12243150",
-      "pubDate": "2026-12-26T02:18:13.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "이달 13~19일 노로바이러스 감염증 환자 289명, 전년 동월比 20.4%↑ “어린이집·유치원 위생관리 중요”겨울철 유행하는 노로바이러스 감염",
-      "importance": 5
-    },
-    {
-      "title": "중학생 제자에 23차례 성범죄…음악교사 징역 4년",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/2026122629977",
-      "pubDate": "2026-12-26T02:07:17.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
-      "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
-      "desc": "국내 증권사 8곳 7500~9000선 제시 반도체 이익 성장·밸류에이션 정상화 관건 PER 회복하면 상승…AI 투자 수익성 변수올해 상반기 코스피 1만 시대를 기대했던 증권가의 눈..",
-      "link": "https://www.mk.co.kr/news/stock/12243148",
-      "pubDate": "2026-12-26T02:06:00.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "국내 증권사 8곳 7500~9000선 제시 반도체 이익 성장·밸류에이션 정상화 관건 PER 회복하면 상승…AI 투자 수익성 변수올해 상반기 코스",
       "importance": 5
     },
     {
@@ -334,36 +404,6 @@
       "importance": 5
     },
     {
-      "title": "“맞고도 고소당할까봐 신고 못 해”…교권침해 겪은 교사 90% ‘침묵’",
-      "desc": "교사 41.8% 교육활동 침해 경험 절반 ‘보복성 아동학대’ 공포 느껴 교보위 개최 7.7% 소극 대응 그쳐교사 10명 중 4명이 올해 업무 수행 중 악성 민원 등 교육활동 침해를..",
-      "link": "https://www.mk.co.kr/news/society/12243147",
-      "pubDate": "2026-12-26T02:03:39.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "교사 41.8% 교육활동 침해 경험 절반 ‘보복성 아동학대’ 공포 느껴 교보위 개최 7.7% 소극 대응 그쳐교사 10명 중 4명이 올해 업무 수",
-      "importance": 5
-    },
-    {
-      "title": "“10년간 장사했는데 나가라”…권리금 받을 수 있을까[똑똑한 부동산] - 이데일리",
-      "desc": "“10년간 장사했는데 나가라”…권리금 받을 수 있을까[똑똑한 부동산] 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2JRWElGaEhuNEx6NEZmOHNxRl82OHVrSXlVNTR1aklBQmxQUW1FN3hNZ2FDMHJKb2F0enZkU0hzLUNlNnJfZlN0amZob09jcGh0SEhVRk50SHhrQmVrUDZEdDFGTjNEcGRaWFVYUkpZclRxcjJvbGNWckIzTTNFWQ?oc=5",
-      "pubDate": "2026-12-26T02:00:09.000Z",
-      "source": "Google 부동산",
-      "cat": "부동산",
-      "summary": "“10년간 장사했는데 나가라”…권리금 받을 수 있을까[똑똑한 부동산] 이데일리",
-      "importance": 5
-    },
-    {
-      "title": "\"10만엔짜리 가방에 11만엔 내라니…\" 日 여행객들 '당혹'",
-      "desc": "",
-      "link": "https://www.hankyung.com/article/202612262835i",
-      "pubDate": "2026-12-26T02:00:01.000Z",
-      "source": "한국경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
       "title": "제주 산간도로 곳곳 통제 … 하늘·바닷길도 차질 - 제주투데이",
       "desc": "제주 산간도로 곳곳 통제 … 하늘·바닷길도 차질 제주투데이",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xbHVPSDlTYjh0WnE0RDZQbTRlcXMyTThfTXZJT3MzdW1ZTzZtOGY5VzRYNTRuUWhhSFhxTWdlZ3NqQjUtOUJPVk9jUDF1dmszQXpLSzBGZG5KbTRPQ085d1c3NGRIOFM0RnFmRmNB?oc=5",
@@ -374,23 +414,23 @@
       "importance": 5
     },
     {
-      "title": "부동산 PF 구조조정에도 증권사 부실 부담 지속…한은, 차환 위험 경고 - m.thepowernews.co.kr",
-      "desc": "부동산 PF 구조조정에도 증권사 부실 부담 지속…한은, 차환 위험 경고 m.thepowernews.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Gc3dzWFFTWTNicGRiZDRLdkhvQkM4aV93THZTQlIwY05nR1c5LTM0ZUsxUG4ycjh6ZnRzUVZqTWNLTklJd2FkZ1BVWlVlNlJzWDZSOTZCeE9VT0tvUnZONlVud2JYTjBkbzY3WXdNSWtwbFF6eUtua0Z4NF9IQQ?oc=5",
-      "pubDate": "2026-12-26T00:00:00.000Z",
-      "source": "Google 부동산",
-      "cat": "부동산",
-      "summary": "부동산 PF 구조조정에도 증권사 부실 부담 지속…한은, 차환 위험 경고 m.thepowernews.co.kr",
+      "title": "[美 의존 보고서④] 반도체가 끌어내린 환율…내년엔 美 금리·해외투자가 관건 - 투데이신문",
+      "desc": "[美 의존 보고서④] 반도체가 끌어내린 환율…내년엔 美 금리·해외투자가 관건 투데이신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qYlVPSkF6VF85QVBZdXl6emRGU3lYWklFeDl6MkhUSmdSOWFxYk5oa3VxbE5lN0Y5aGh4VG5nYVhJSUhGNjUwQUFnR0IxVzYya2dqUmdnM1k0ckdHekI5a0ZISEkwM3hMWXVz0gFvQVVfeXFMUHVDdGJNOTFjbzBxU2daYWVWVzVmdTZuM1pZNW5pWU9XaWp0c01yTjlVUEZKRFVNVFdYVGpUcGRUTGVTbnI2Sm14bF9TdnF4eGY3c0NfeGZDYWJqLWFjeDNnT09XNW5ONV9SakUtM1dR?oc=5",
+      "pubDate": "2026-12-26T00:38:03.000Z",
+      "source": "Google 경제",
+      "cat": "경제",
+      "summary": "[美 의존 보고서④] 반도체가 끌어내린 환율…내년엔 美 금리·해외투자가 관건 투데이신문",
       "importance": 5
     },
     {
-      "title": "“전월세 씨 안 말랐다”는 李대통령, 진짜일까[부동산 취재로그] - 이데일리",
-      "desc": "“전월세 씨 안 말랐다”는 李대통령, 진짜일까[부동산 취재로그] 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZWhmV3VDMVZNdUtGMU9vZVJRY2RERHFJSnpXay0zWkFzY0tPRTA1eHVKM1dydU1tRDVnZWxqNHBzaVBpaXRiOW9WN1RVdHRnUERaME1VU2hoc0xJaHJrWXBsZkx6Rm16NjBTcW56dGNTVlhIQl8tbkJfNTlyaFZ0MA?oc=5",
-      "pubDate": "2026-12-25T22:30:04.000Z",
+      "title": "\"첫 전세 계약인데\"…등기부등본 뭘 봐야 하나[부동산사용설명서] - 뉴스1",
+      "desc": "\"첫 전세 계약인데\"…등기부등본 뭘 봐야 하나[부동산사용설명서] 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wOFZtYWhvbW5Pa2JwWHdRTHdNNU1SNWR2VGJaTWN2bVU2cDBJWGhDN0o3VDZvb3pZYkI0dzRQanNQR2kyZ1JraTNYY3g0QmQ2bU1MSDRWYTJMVFE?oc=5",
+      "pubDate": "2026-12-25T22:05:00.000Z",
       "source": "Google 부동산",
       "cat": "부동산",
-      "summary": "“전월세 씨 안 말랐다”는 李대통령, 진짜일까[부동산 취재로그] 이데일리",
+      "summary": "\"첫 전세 계약인데\"…등기부등본 뭘 봐야 하나[부동산사용설명서] 뉴스1",
       "importance": 5
     },
     {
@@ -414,6 +454,16 @@
       "importance": 5
     },
     {
+      "title": "\"당신도 '상속 사냥' 당할 수 있다\"…상속 지분 사서 아파트 통째로 경매로 넘겨 - 땅집고",
+      "desc": "\"당신도 '상속 사냥' 당할 수 있다\"…상속 지분 사서 아파트 통째로 경매로 넘겨 땅집고",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QeWxIU1hkZ1VOMXUxdzJqeV9FWHBtUDlHa2Q2YWp3R1MzMTlLdmVlNWxPOGlzQ3NsMmNkYm9aSENvUFZrdnNTYjcxYjNuMjFQaG00QnVLaUw0cGQyNkJ2S3NSSDYwS29OdEp1cGNmZ0ZuaEkxbmR4VnVWRENOM03SAXNBVV95cUxOUWM0ZXBSaXlMOEszRHVLNjRyUC1aaFk4dThwa1RoS1hqUzdTamNnZmc2MkNINE5weUlzMHdxTlRvTlJRYUYyaGhGNXY0TlNPc0pBUDktd3RYaDNHb21xNlRHcE1rdkMzNnE4M09aUTc1MVVn?oc=5",
+      "pubDate": "2026-12-25T21:00:00.000Z",
+      "source": "Google 부동산",
+      "cat": "부동산",
+      "summary": "\"당신도 '상속 사냥' 당할 수 있다\"…상속 지분 사서 아파트 통째로 경매로 넘겨 땅집고",
+      "importance": 5
+    },
+    {
       "title": "[AI로 본 부동산] 서울 알짜 공공기관 부지, 주택공급 새 활로 열리나 - 뉴스핌",
       "desc": "[AI로 본 부동산] 서울 알짜 공공기관 부지, 주택공급 새 활로 열리나 뉴스핌",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vVkl1ZkFGZExNZU5kZlNZaWZBWWFRTkZzaVB1dXAxSVE2akgyMW5yOXhnempmNm9QVWpXSEQ4UGlfS0xJYlZaMERnZGdKaGFzQ0dOZkh3ZE4xRlhF?oc=5",
@@ -421,6 +471,16 @@
       "source": "Google 부동산",
       "cat": "부동산",
       "summary": "[AI로 본 부동산] 서울 알짜 공공기관 부지, 주택공급 새 활로 열리나 뉴스핌",
+      "importance": 5
+    },
+    {
+      "title": "국립금오공대·경운대, 대법원장 탄핵소추안 가결 관련 학생총회 추진 - 미디어디펜스",
+      "desc": "국립금오공대·경운대, 대법원장 탄핵소추안 가결 관련 학생총회 추진 미디어디펜스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QRWRhQWktdmFQOXBJQktzQVc0dDlNV1FrSlJPZFFoQmNDZmxIWkNsWVVFZ2hNallFcTdfY2JITTJrUnZULS1RbFVvbnFCS0FsQzZQRHpJbUJ3WldWSkpwOUFZX0dnRXRzb2xv?oc=5",
+      "pubDate": "2026-12-25T20:44:31.000Z",
+      "source": "Google 사회",
+      "cat": "사회",
+      "summary": "국립금오공대·경운대, 대법원장 탄핵소추안 가결 관련 학생총회 추진 미디어디펜스",
       "importance": 5
     },
     {
@@ -434,16 +494,6 @@
       "importance": 5
     },
     {
-      "title": "황혜연 교수의 부산·경남 부동산 ‘톡톡(talk talk)’-올해가 가기 전 세입자·집주인이 챙겨야 할 3가지 - 부산경남대표방송 KNN 뉴스",
-      "desc": "황혜연 교수의 부산·경남 부동산 ‘톡톡(talk talk)’-올해가 가기 전 세입자·집주인이 챙겨야 할 3가지 부산경남대표방송 KNN 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ERWFjYXNNVmhmT3dEbkVVSTVqLU95ZG1hXzF6Qzd4QTZ2MXpjNmdnUWRtZHVCa0xJZnRYdFBpMVFqTlBFUVhfZkQzQ0VYT3o0ZlNaNmhpZw?oc=5",
-      "pubDate": "2026-12-25T16:27:05.000Z",
-      "source": "Google 부동산",
-      "cat": "부동산",
-      "summary": "황혜연 교수의 부산·경남 부동산 ‘톡톡(talk talk)’-올해가 가기 전 세입자·집주인이 챙겨야 할 3가지 부산경남대표방송 KNN 뉴스",
-      "importance": 5
-    },
-    {
       "title": "어제의 사건·사고 브리핑 ｜ 2026년 12월 25일 - 데일리25",
       "desc": "어제의 사건·사고 브리핑 ｜ 2026년 12월 25일 데일리25",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SYmJfSlZRT3RwNHl1aG1PTHM5ZDdFMDhDZFRacVc4N3NvTEdHbGpOWDBtcGNqWDFEdVY2N2dTQ21aa2hyWDFuQ1JKejl5UVdNaEZZNWNyeXRNaWZyUFZjNEVSMG5rSG1LeVE2UzRR?oc=5",
@@ -454,16 +504,6 @@
       "importance": 5
     },
     {
-      "title": "성탄절 제주 강풍에 항공편, 여객선 결항 속출 - 제주투데이",
-      "desc": "성탄절 제주 강풍에 항공편, 여객선 결항 속출 제주투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUN0ljRFlfVXJnYjZJSnJENGhhQ2NLNkZpUnVpazdEU0M2Wi1RNW9wLWhXd0p6WHczWjFud0tYZm5maGNHejdqQTl1SlpwUFRUWHJuLVBkRmJSbzlpNjV1bDZxeFRfUmFQbk80eHlR?oc=5",
-      "pubDate": "2026-12-25T13:27:42.000Z",
-      "source": "Google 사회",
-      "cat": "사회",
-      "summary": "성탄절 제주 강풍에 항공편, 여객선 결항 속출 제주투데이",
-      "importance": 5
-    },
-    {
       "title": "성탄절 거제조선소 덮친 비극…한화오션서 40대 노동자 추락사 - 거제신문",
       "desc": "성탄절 거제조선소 덮친 비극…한화오션서 40대 노동자 추락사 거제신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56T3l3V0YxZkZMeVdJY1BJV0dWb1NCdDVkc2V2MFFzX3k4NjBHWDRhNmpSWDQ1QlFKN21Oa1pONHN5aXp1elYydFZFZVhKdE4zMjZMN3kzSjZnT21VbldxcnJ6TTZpcFQ0MUFOb3F3?oc=5",
@@ -471,16 +511,6 @@
       "source": "Google 사회",
       "cat": "사회",
       "summary": "성탄절 거제조선소 덮친 비극…한화오션서 40대 노동자 추락사 거제신문",
-      "importance": 5
-    },
-    {
-      "title": "수수료 노려 60억대 허위 계산서 발급한 부동산업자 - 대전일보",
-      "desc": "수수료 노려 60억대 허위 계산서 발급한 부동산업자 대전일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50czF0TkhfelJoaldsQ2JHZkRqNzJ2bnVsaFJYV25CV2xON2dtN3p0VGhXOGJoU2RfU3BIOVl6b0FOWW5RYjZuRTJyR1FYYUlzVHBWSk1iUDZuZ1V5NmRraF9JU0RycjlMVXlKUzdyb9IBc0FVX3lxTE4zNjBhYWhRQVpwUlA2Q2lwWkZVc0M0RFE5Z1N0TW9fN0xvTVp1cUVFTlU0NFR0WWxDNWMwN0JabkF0Y3RaZ19BUkRCTUVHbVUyZ2VNbUtiVU94Z21qMThVY0l0OEhYNnFUYmVhOGlFdVp2WFk?oc=5",
-      "pubDate": "2026-12-25T12:45:00.000Z",
-      "source": "Google 부동산",
-      "cat": "부동산",
-      "summary": "수수료 노려 60억대 허위 계산서 발급한 부동산업자 대전일보",
       "importance": 5
     },
     {
@@ -511,16 +541,6 @@
       "source": "Google 부동산",
       "cat": "부동산",
       "summary": "서울은 없어서 못 팔고, 지방은 있어도 못 팔았다… 2026 부동산 시장 결산 네이버페이 머니스토리",
-      "importance": 5
-    },
-    {
-      "title": "2027년 서울 부동산시장, 숨 고른 뒤 반등할 수도 - 신동아",
-      "desc": "2027년 서울 부동산시장, 숨 고른 뒤 반등할 수도 신동아",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4telFRLThMQVlSX0lkckY3SXlLVGM5ckU2TXdNREhvb2I0MGtnWGo0V1JXWnJHejIwRjRMRlFSN2lTRGFka081V3dZR1Q0cF9udDBYajFVQWR4dw?oc=5",
-      "pubDate": "2026-12-25T08:00:02.000Z",
-      "source": "Google 부동산",
-      "cat": "부동산",
-      "summary": "2027년 서울 부동산시장, 숨 고른 뒤 반등할 수도 신동아",
       "importance": 5
     },
     {
@@ -574,6 +594,16 @@
       "importance": 5
     },
     {
+      "title": "월급 200만원 받던 간호사, 4년 만에 '27억' 자산가 된 비결은 - 이데일리",
+      "desc": "월급 200만원 받던 간호사, 4년 만에 '27억' 자산가 된 비결은 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUWloNDRycXBSbWJ4TVhDV2h6N0tpRGw5ckJCaW44V0FMMFZXamZGaERxRERMZ25hNkdmX3VCczNZUFRrazd4TGdKbGtPcnI0YUxIckRqSmJCQVZMNXFMM3gwcS1KUjRjRTdOY2VVN1QyQXhmOG1KempsZ1MzeHVmSg?oc=5",
+      "pubDate": "2026-12-25T00:53:45.000Z",
+      "source": "Google 부동산",
+      "cat": "부동산",
+      "summary": "월급 200만원 받던 간호사, 4년 만에 '27억' 자산가 된 비결은 이데일리",
+      "importance": 5
+    },
+    {
       "title": "대학생들 함성에 민주당 '뼈 아픈' 반성문… 고개 숙였지만 탄핵 철회는 '일축' - 한국일보",
       "desc": "대학생들 함성에 민주당 '뼈 아픈' 반성문… 고개 숙였지만 탄핵 철회는 '일축' 한국일보",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PdEhXM0JScjZKdGV2Qkw2SXNCTnduOUo1SkZTTlJpRjh4LXlGelU5aDJ3ZVlTYWtHaEh3bDlMOFZPMEpJRTd5aHhkeEJodHVDTk5aSzh1ZUl0ZFBJSkY4b3FFVjQ3ZWVYcHpsTjJB0gFzQVVfeXFMUDFDUUxOSGFhanAwNXQyNTBQSFZFT1lzdWtNRC05Z3REZlBCQVdjeHZTN0RNYzlPOEx1UkxSSnVUNW4zdjJfZlcxWFk3WWx2OTVTMEpCbFpSQk93aVZnNDJIOUFiblVxa0FEUU5lS1BZRXc5MA?oc=5",
@@ -591,16 +621,6 @@
       "source": "Google 스포츠",
       "cat": "스포츠",
       "summary": "미식축구·농구·야구의 나라? 미국에 여자 대학배구 '붐' 한국일보",
-      "importance": 5
-    },
-    {
-      "title": "[한국은 지금] 정치학자 112명 “대법원장 탄핵소추 깊은 우려..재론해야” - VOA 한국어 홈페이지",
-      "desc": "[한국은 지금] 정치학자 112명 “대법원장 탄핵소추 깊은 우려..재론해야” VOA 한국어 홈페이지",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wZ0c1N0toUURTSm9JMnowZHBsRTF3UXlzOEJneTV5azZOUGZqdXczYWRRWnc1WEdkYUtHSmtDMDNPRHVSNjJYX25oY3hhNGlKeldDS1BSYlFldElwV3BPSzNNaV9QTlIzRkJpRWduZ1F6aE9Gb0RlZ2NxQ0jSAX9BVV95cUxPY2pYSWhLQ19DdVc1OWZaZ0djVGIzZWZDOVFtTTVsZjR3dlU2UDZZSURXYUtHNVpuc0pZd095TURTU21wYnNDTTh1SFBoSEd0SG1COFFNclBvU2xoRHlFOVNOMl95OGRYM1YzNmNUUTJ3Qk1EV1pncURpQjNnQVNJ?oc=5",
-      "pubDate": "2026-12-24T18:01:30.000Z",
-      "source": "Google 정치",
-      "cat": "정치",
-      "summary": "[한국은 지금] 정치학자 112명 “대법원장 탄핵소추 깊은 우려..재론해야” VOA 한국어 홈페이지",
       "importance": 5
     },
     {
@@ -644,6 +664,16 @@
       "importance": 5
     },
     {
+      "title": "나경원, 국회의원 전원에 ‘조희대 탄핵 찬반 토론’ 제안 - 시사저널",
+      "desc": "나경원, 국회의원 전원에 ‘조희대 탄핵 찬반 토론’ 제안 시사저널",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Uno3b25IVVkxQUZ1eW1aWWdSb2ptdmtaUXdvUjgxYlVpSjlTVk1fbEUycjhlcTUxT2JSajZlUEVfUmFXX1FOcENNWGtlVF9uX21XcXBuTDJsR1lYNmNXZk9QRTFDVzk3WGRkTG1MQdIBc0FVX3lxTE9GU0ZicG9fTm5RSEJhRzZUVjBlcFlsOUViUWVSOG03Y0hOcVFEdjhyTXFlS1BVTEJfcThxQ2VUUWFraVJJaklza1RIbXAzSUtWWlJmZmE4VVI1M3lYNTVJLXN1WWxCbEp4MzFhZ0lWd1hFM1k?oc=5",
+      "pubDate": "2026-12-24T06:45:33.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "나경원, 국회의원 전원에 ‘조희대 탄핵 찬반 토론’ 제안 시사저널",
+      "importance": 5
+    },
+    {
       "title": "정치학자 112명 공동선언…“탄핵은 최후 수단, 국회 재론해야” - 교수신문",
       "desc": "정치학자 112명 공동선언…“탄핵은 최후 수단, 국회 재론해야” 교수신문",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsRndtMENvVEQzVk1ELTNleTY1REt3Vm9pQU1xdC14LWIxeFQ2ZUpnWTNEMVBIM1RraU5QSVFRMGE2NHdPaEM0bXF1bFV5U21MLUdPSFVHOXhTYk1wMmg5ZzdaS0lZc2M?oc=5",
@@ -674,26 +704,6 @@
       "importance": 5
     },
     {
-      "title": "청주 야산서 여고생 숨진 채 발견…경찰 조사 - 충청일보",
-      "desc": "청주 야산서 여고생 숨진 채 발견…경찰 조사 충청일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYX0xaY1Y4YTNuSXRoT0xMOGtYcC1FeU02WndmdjNYN083T1hxT21KRGNuaG4xdGRqUWZTQzVqaW5vNG9xQzRsaG1Pd0pESnRUcmIyQ3NYTWR4YWFuS3ctT09KenE0NDJEaFgtQXdnei0?oc=5",
-      "pubDate": "2026-12-24T05:26:11.000Z",
-      "source": "Google 사회",
-      "cat": "사회",
-      "summary": "청주 야산서 여고생 숨진 채 발견…경찰 조사 충청일보",
-      "importance": 5
-    },
-    {
-      "title": "‘징계 무효 승소’ 배현진 “장동혁 지도부 ‘정치 숙청’에 첫 사망선고” - 한겨레",
-      "desc": "‘징계 무효 승소’ 배현진 “장동혁 지도부 ‘정치 숙청’에 첫 사망선고” 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EUHVDN3RHa0dkeTlQNFdIcEFpd1NrZnk3SmZYdEFNOENxS2Q4QXFVOTRRZHJDTTNTcXJlR0lzbVR2c0lCRTcyNHY5bl9hWllDMkt1cjhWV3ZGcUtFUm1oS3NhOS1QUjA0R2c?oc=5",
-      "pubDate": "2026-12-24T05:19:00.000Z",
-      "source": "Google 정치",
-      "cat": "정치",
-      "summary": "‘징계 무효 승소’ 배현진 “장동혁 지도부 ‘정치 숙청’에 첫 사망선고” 한겨레",
-      "importance": 5
-    },
-    {
       "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자 外 - 톱데일리",
       "desc": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자 外 톱데일리",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UVFoydi1fUmRoV3lpZmJxWk02NlF4UEtYbkI0aUNuMlBmcVdQRy1Xck9sa3RSTWpzYVBTTm1oY2tQemNjLUtxRThQdXlxSHZj?oc=5",
@@ -711,16 +721,6 @@
       "source": "Google 사회",
       "cat": "사회",
       "summary": "사천서 오토바이·승용차 충돌…20대 운전자 심정지 경남도민일보",
-      "importance": 5
-    },
-    {
-      "title": "고기철 \"공공기관 제주 이전 참담…민주당, 정치 책임져야\" - 제주의소리",
-      "desc": "고기철 \"공공기관 제주 이전 참담…민주당, 정치 책임져야\" 제주의소리",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GV1JfbUl6V2pEdmlGLXVySFRydkhyU3hKYnY4ZDJQMm9vQi1rZ1ZkU2J1am5aV2I3U0pOSXN3V25YTzBKMnZRSEN4UTA1VW5XQWhhcHA4c3JsMUUtTFZqcnNGZkg5WjcxVUlJ?oc=5",
-      "pubDate": "2026-12-24T02:24:12.000Z",
-      "source": "Google 정치",
-      "cat": "정치",
-      "summary": "고기철 \"공공기관 제주 이전 참담…민주당, 정치 책임져야\" 제주의소리",
       "importance": 5
     },
     {
@@ -774,13 +774,13 @@
       "importance": 5
     },
     {
-      "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 - ebn.co.kr",
-      "desc": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 ebn.co.kr",
+      "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 - www.ebn.co.kr",
+      "desc": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 www.ebn.co.kr",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MaFRrUVpqZTJIUjVPa3FhRENRMlFPU0ExUWowTmM5Sm0weXU0b2RneWVlZWV1MUtzdjB6bHdCSmNfbnJUY0JmYjdCYzV5U0FDMVExUnA5MDFydnVrMjhCYnYzZkRQNDkz?oc=5",
       "pubDate": "2026-12-24T00:41:25.000Z",
       "source": "Google IT",
       "cat": "IT",
-      "summary": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 ebn.co.kr",
+      "summary": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 www.ebn.co.kr",
       "importance": 5
     },
     {
@@ -791,6 +791,16 @@
       "source": "Google IT",
       "cat": "IT",
       "summary": "오픈AI 반도체 독자 설계 성공…국내 팹리스 경쟁 비상 스페셜경제",
+      "importance": 5
+    },
+    {
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자 - IT조선",
+      "desc": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자 IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zNFc2amdDTzRreEU4eU1iVFppNk9yOG94ZTV3VHR4a29hZVh0UUt6X2pDVnFaYzlwOGl0SmdsZ3lHakVJVnBSRWVBYnpFa3d3NlRtVWhOcVBWRlNmbE1CWUQ1LUJRWkxEZTBzSm4xU1PSAXRBVV95cUxQTmFhWi1OcU52QU1pTEZaaWpybkR1MUFBcUZPeXp2OEpoT1dybnIxTzRzdEV0TUFrNVZQR1FISHBPMTFfY25LYkU4eE56Z3VTbUZFSzdCU2hiZWJDLXNJcDNHemtwMzJRdk5hUW15VG1GUGMwcw?oc=5",
+      "pubDate": "2026-12-24T00:05:23.000Z",
+      "source": "Google IT",
+      "cat": "IT",
+      "summary": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자 IT조선",
       "importance": 5
     },
     {
@@ -864,6 +874,26 @@
       "importance": 5
     },
     {
+      "title": "​이 대통령, ‘부동산 불법투기 대책회의’ 주재…부동산감독원 설립 논의 - KBS 뉴스",
+      "desc": "​이 대통령, ‘부동산 불법투기 대책회의’ 주재…부동산감독원 설립 논의 KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50dlNHQVVtczNRWktwM2pxUlVHeXZtZEctb0VOSlpTSjJMMHdqWFJEelI4WjJUVmhnYUJGbUpXenhKNktNOFdLeXhZWlphS2pfRVg0Yi1XQXNEak1YZFB4VEdXOTA4Zw?oc=5",
+      "pubDate": "2026-12-23T10:38:00.000Z",
+      "source": "Google 부동산",
+      "cat": "부동산",
+      "summary": "​이 대통령, ‘부동산 불법투기 대책회의’ 주재…부동산감독원 설립 논의 KBS 뉴스",
+      "importance": 5
+    },
+    {
+      "title": "서천 규모 3.6 지진…충남도 비상대응체계 가동 - 에이티엔뉴스",
+      "desc": "서천 규모 3.6 지진…충남도 비상대응체계 가동 에이티엔뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NaDU5UktrYUZkQWVXaVNqYzZZVzByX20wTnB3Nmt4RFlyZnNzWk56b1pPdmxsbnBhUnkwMHFsYXZOMnBoRDAzWDFXMlV6Z19uaHJub2huOFJqc2lZdjNEZGFKcWVXMWtCOU5zNQ?oc=5",
+      "pubDate": "2026-12-23T05:21:30.000Z",
+      "source": "Google 사회",
+      "cat": "사회",
+      "summary": "서천 규모 3.6 지진…충남도 비상대응체계 가동 에이티엔뉴스",
+      "importance": 5
+    },
+    {
       "title": "젠슨 황, AI 반도체 임대로 중국 유출 막는다 - 세이프머니",
       "desc": "젠슨 황, AI 반도체 임대로 중국 유출 막는다 세이프머니",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jQ1ZfX2o3aHUxTV9tcXdFX3Y4SXFjTU1feTJTQWpQYmd1YW90UEZGRExZM2VOU2szclJJY3hBemFYOWlZQUZwVnhhZE04S3p5RVpzdXpTcm5fUVdldUdzOEVkNGlEa2RHaDB6YS1B?oc=5",
@@ -871,6 +901,16 @@
       "source": "Google IT",
       "cat": "IT",
       "summary": "젠슨 황, AI 반도체 임대로 중국 유출 막는다 세이프머니",
+      "importance": 5
+    },
+    {
+      "title": "KT인베스트먼트, 역대 최대 800억 AI·반도체 펀드 결성 - 포인트데일리",
+      "desc": "KT인베스트먼트, 역대 최대 800억 AI·반도체 펀드 결성 포인트데일리",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yQmFlSkl5V3pzRzA5RnNLQzJqdllUNW8wb1drVERDemJ5ZnR4aTRMdlRES0dBdkhwWmU1dmVGanM4SnZjY3ZaOHhRQm4yQ3UtbG9FaWZYNHhOdWMtdVd0TVZFMUltY2M5X1ltVnNWQl_SAXRBVV95cUxQU3A0M1F3VkJ0VTRsbDZGM0hMMG9rbkxIcy1GOFFSaGk5SDVxWktjeWp6WlBxSkN1QUFNdXAtMDZiMkcxVnhGR294VXlIbzlRRk1WT1VtWUx3YXdhRHN1Q1RzajE1Y3l1QWdjbF9tSnkzSWY1Mg?oc=5",
+      "pubDate": "2026-12-23T01:40:09.000Z",
+      "source": "Google IT",
+      "cat": "IT",
+      "summary": "KT인베스트먼트, 역대 최대 800억 AI·반도체 펀드 결성 포인트데일리",
       "importance": 5
     },
     {
@@ -904,16 +944,6 @@
       "importance": 5
     },
     {
-      "title": "문샷AI, ‘키미 K3.2 플래시’ 공개…중국산 AI 반도체에 최적화 - IT조선",
-      "desc": "문샷AI, ‘키미 K3.2 플래시’ 공개…중국산 AI 반도체에 최적화 IT조선",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qSEVieTI0QXFYNWFaSlJEUndXMlFnc0dSRWxDa0Zsbl9UejRnZndZLVlPRkdWZGNKQWNmWlpXZGkwLTBPMlFvd056dTMtaHNnZGxKbVAxcmtqYkpuMWtDb3dtUE5JVU1jc1h0TEhBbTPSAXRBVV95cUxQWTBfM2ZKWHBjV2FUVWtyZmpJdGpVbGtJa3B0M0pIOGhUckthRmwxYlF6T0NUcVE3Y1N5QUU1M01XbUJkT184QkZvcjVSZ2xrVlJQRUNwRGwyY1k5Z1RiVGU2akpJb21MZC1JYUg5TDdaOEpVRg?oc=5",
-      "pubDate": "2026-12-22T08:46:29.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "문샷AI, ‘키미 K3.2 플래시’ 공개…중국산 AI 반도체에 최적화 IT조선",
-      "importance": 5
-    },
-    {
       "title": "국립외교원, 내년 국제정세 전망…“조건부 북미대화 있을 수도” - KBS 뉴스",
       "desc": "국립외교원, 내년 국제정세 전망…“조건부 북미대화 있을 수도” KBS 뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00RzFBM25pTUJOcE9iTGZkaldoMEtfdktzYno2RWgyVHh6aENaYXF5TmZVWXhIR2FNSmV6dVVNYzNVekc5aDJIbmxnMFlXTXFpVTdZNFBLc3VZOGg2am5Nc3dTNmlGZw?oc=5",
@@ -924,16 +954,6 @@
       "importance": 5
     },
     {
-      "title": "과학기술정보통신부, 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 - hkilbo.kr",
-      "desc": "과학기술정보통신부, 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 hkilbo.kr",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JVjlrLUl4S28ydjhnTllpTWFoNVgtZTdKM0Y4WUZNeHAtNzJvR0p1VkxvRGwzUDdlVTA2Z041TTIzSlQzMzJXbjRvUldVQlNlMGlqMERwM0hPbjYya2pMVm55UEFQRkU?oc=5",
-      "pubDate": "2026-12-22T05:19:15.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "과학기술정보통신부, 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 hkilbo.kr",
-      "importance": 5
-    },
-    {
       "title": "오산시 다가구주택서 불…주민 10명 구조 - 기호일보",
       "desc": "오산시 다가구주택서 불…주민 10명 구조 기호일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnRzh6Q2I1SjdrcnJxY19JT09FR3AwOHNGa0ZUOXhTdHdiVWZBZDlXaUIycDBSU0o1QmFOaV8yNDViOGlQcGtuUU1aTWFwdjdxaE1PTmsxSUZQMjNKN2xPN2VBVTEwOGZBemJmdVVEcw?oc=5",
@@ -941,16 +961,6 @@
       "source": "Google 사회",
       "cat": "사회",
       "summary": "오산시 다가구주택서 불…주민 10명 구조 기호일보",
-      "importance": 5
-    },
-    {
-      "title": "내년 경제도 AI가 이끈다...반도체 쏠림은 경계 - 지디넷코리아",
-      "desc": "내년 경제도 AI가 이끈다...반도체 쏠림은 경계 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ORlFSNm5Ed2NTLWhNQk5NVl9UREI0YkVOSmJ2QllDTFYyUzNaSTU2MXdCeWw1SU1qakVCbUIyVWNmeHVVSUpVZVpvME9HdGxBQnhIQXpB?oc=5",
-      "pubDate": "2026-12-22T03:04:31.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "내년 경제도 AI가 이끈다...반도체 쏠림은 경계 지디넷코리아",
       "importance": 5
     },
     {
@@ -991,16 +1001,6 @@
       "source": "Google IT",
       "cat": "IT",
       "summary": "삼성전자, 딥엑스와 AI 반도체 협력 강화...2나노 파운드리 생태계 확대 M이코노미뉴스",
-      "importance": 5
-    },
-    {
-      "title": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개 - 연합뉴스",
-      "desc": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxV2R2aWVBckptWjhvS2JxcHZKcDc5aUJJZGtCRXR4QTJVTlFSc1FOREFqV1NzZ2Q5T2xFMzFnZFdtZjNXUEVSRXd3YzlMSmN5SWZzbmlyOHVBTE3SAWBBVV95cUxNQU0zNDdReW5tbDJUYlJyV0M1YUZydi11WFdrNHBQR1BwbDJ5Q2plMEJKSksya0ZlWmFzbFkzU1psSjlpZC1OSDY4S1ZJNmlrUHJfQU14aFEzMThpdWxrWGQ?oc=5",
-      "pubDate": "2026-12-21T21:30:02.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개 연합뉴스",
       "importance": 5
     }
   ]
