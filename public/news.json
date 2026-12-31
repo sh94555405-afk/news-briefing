@@ -1,8 +1,198 @@
 {
-  "updatedAt": "2026-12-31T14:03:04.637Z",
-  "updatedAtKST": "2026-12-31 23:03 KST",
-  "count": 90,
+  "updatedAt": "2026-12-31T23:16:02.959Z",
+  "updatedAtKST": "2027-01-01 08:16 KST",
+  "count": 60,
   "articles": [
+    {
+      "title": "아이폰 3억5000만대 해킹 위험…지금 업데이트하세요",
+      "desc": "웹사이트 접속만으로 계정 탈취 우려 비밀번호·문자 인증도 무력화 가능성 해커들, 한 시간에 공격 코드 40번 수정 보안업체, iOS 27.3.1 이상 설치 권고전 세계에서 사용 중..",
+      "link": "https://www.mk.co.kr/news/world/12247610",
+      "pubDate": "2026-12-31T22:41:01.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "웹사이트 접속만으로 계정 탈취 우려 비밀번호·문자 인증도 무력화 가능성 해커들, 한 시간에 공격 코드 40번 수정 보안업체, iOS 27.3.1",
+      "importance": 5
+    },
+    {
+      "title": "주식 수 줄었지만 지분율 그대로…가업상속공제 유지될까 [바른 상속·기업승계 리포트]",
+      "desc": "김지은 법무법인 바른 변호사가업상속공제는 단순히 상속세 부담을 덜어주는 제도가 아니다. 대법원은 가업상속 및 가업승계에 대한 과세특례의 취지가 “중소기업의 영속성을 유지하고 경제 ..",
+      "link": "https://www.mk.co.kr/news/society/12247015",
+      "pubDate": "2026-12-31T22:00:00.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "김지은 법무법인 바른 변호사가업상속공제는 단순히 상속세 부담을 덜어주는 제도가 아니다. 대법원은 가업상속 및 가업승계에 대한 과세특례의 취지가 ",
+      "importance": 5
+    },
+    {
+      "title": "“해돋이 보러 나갔다가 얼어붙겠네”…새해 첫날, 전국 영하권 강추위",
+      "desc": "새해 첫날인 1일 전국 대부분 지역에 강추위가 찾아오고 곳곳에 눈이 내리겠다. 충남 서해안과 전라권, 제주도 등에서는 눈이나 비가 내리면서 해돋이를 보기 어려울 전망이다. 기상청에..",
+      "link": "https://www.mk.co.kr/news/society/12247589",
+      "pubDate": "2026-12-31T21:54:13.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "새해 첫날인 1일 전국 대부분 지역에 강추위가 찾아오고 곳곳에 눈이 내리겠다. 충남 서해안과 전라권, 제주도 등에서는 눈이나 비가 내리면서 해돋",
+      "importance": 5
+    },
+    {
+      "title": "신동빈·한성숙부터 임영웅·안유진까지…‘의기양양’ 양띠 인물열전",
+      "desc": "2027년 정미년 빛낼 인사들2027년 정미년(丁未年)을 맞아 양띠 인물들의 활약에 기대가 모인다. 1943년생부터 2003년생까지 이들은 정치·산업·금융·문화예술·스포츠 등 각 ..",
+      "link": "https://www.mk.co.kr/news/culture/12247588",
+      "pubDate": "2026-12-31T21:53:03.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "2027년 정미년 빛낼 인사들2027년 정미년(丁未年)을 맞아 양띠 인물들의 활약에 기대가 모인다. 1943년생부터 2003년생까지 이들은 정치",
+      "importance": 5
+    },
+    {
+      "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
+      "desc": "대장ETF, 66개서 85개로 늘어나 순자산규모 20조 넘는 상품도 2종 조선·방산·中 전기차는 타이틀 반납 HANARO Fn K-반도체 수익률 1위2026년 국내 증시에서 반도체..",
+      "link": "https://www.mk.co.kr/news/stock/12247586",
+      "pubDate": "2026-12-31T21:51:02.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "대장ETF, 66개서 85개로 늘어나 순자산규모 20조 넘는 상품도 2종 조선·방산·中 전기차는 타이틀 반납 HANARO Fn K-반도체 수익률",
+      "importance": 5
+    },
+    {
+      "title": "“혈관 잘못 찌르면 죽이겠다”…응급실 간호사 협박한 전 의장 아들",
+      "desc": "술에 취해 폭력을 휘둘러 징역형의 집행유예를 선고받은 전 지방의회 의장의 아들이 집행유예 기간에 음주운전과 폭행을 저지르고 응급실 의사와 간호사까지 위협해 실형을 선고받았다. 춘천..",
+      "link": "https://www.mk.co.kr/news/society/12247583",
+      "pubDate": "2026-12-31T21:33:42.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "술에 취해 폭력을 휘둘러 징역형의 집행유예를 선고받은 전 지방의회 의장의 아들이 집행유예 기간에 음주운전과 폭행을 저지르고 응급실 의사와 간호사",
+      "importance": 5
+    },
+    {
+      "title": "은퇴 코앞인데 ‘한달 310만원’ 어디서 나오나…적정 생활비라는데",
+      "desc": "국민연금 노후생활 인식 조사 최소한 月 230만5000원 필요 은퇴 시점 67.8세로 더 늦어져50대 이상 중고령자가 생각하는 부부의 한 달 적정 생활비는 310만원인 것으로 나..",
+      "link": "https://www.mk.co.kr/news/economy/12247571",
+      "pubDate": "2026-12-31T21:14:11.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "국민연금 노후생활 인식 조사 최소한 月 230만5000원 필요 은퇴 시점 67.8세로 더 늦어져50대 이상 중고령자가 생각하는 부부의 한 달 적",
+      "importance": 5
+    },
+    {
+      "title": "“중국 영향력 무시무시하다”…스마트폰 보조금 끊으면 벌어질 일",
+      "desc": "냉장고·TV 등 가전도 포함 최대 500위안 지원 끊기로중국 정부가 새해부터 스마트폰과 주요 가전 제품에 대한 보조금을 폐지한다. 중국 스마트폰 수요 위축이 불가피해지면서 한국 반..",
+      "link": "https://www.mk.co.kr/news/world/12247570",
+      "pubDate": "2026-12-31T21:13:41.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "냉장고·TV 등 가전도 포함 최대 500위안 지원 끊기로중국 정부가 새해부터 스마트폰과 주요 가전 제품에 대한 보조금을 폐지한다. 중국 스마트폰",
+      "importance": 5
+    },
+    {
+      "title": "어제의 사건·사고 브리핑 ｜ 2026년 12월 31일 - 데일리25",
+      "desc": "어제의 사건·사고 브리핑 ｜ 2026년 12월 31일 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuMUdlNExLNDkwVHBsOXp0N0laN2lKMGljR1VJVVdhU1VtTXUtVmVBQWY3S1hCbXk0R1VjbzY4cU1ZdmR2V29nNm9SX00xMjVfQVVSTzJxU3VFVE92VFFlRmc2N20wSEpuOHZsWmFn?oc=5",
+      "pubDate": "2026-12-31T20:52:22.000Z",
+      "source": "Google 사회",
+      "cat": "사회",
+      "summary": "어제의 사건·사고 브리핑 ｜ 2026년 12월 31일 데일리25",
+      "importance": 5
+    },
+    {
+      "title": "“죽음 문턱에서 딱 한 가지만 후회했어요” … 스님이 산에서 내려온 이유",
+      "desc": "⑲ 11년째 매일 300끼 탑골공원 밥상 지키는 원경 스님 “남은 인생을 호젓하게 살면서 생명 에너지를 소모적으로 쓸 것인가.” 서울 북한산 자락 심곡암에서 조용히 수행하던 원경 ..",
+      "link": "https://www.mk.co.kr/news/culture/12246974",
+      "pubDate": "2026-12-31T20:20:00.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "⑲ 11년째 매일 300끼 탑골공원 밥상 지키는 원경 스님 “남은 인생을 호젓하게 살면서 생명 에너지를 소모적으로 쓸 것인가.” 서울 북한산 자",
+      "importance": 5
+    },
+    {
+      "title": "불륜으로 떠들썩했지만 “사랑해요 젠슨” … 대만인들이 그를 감쌀 수 밖에 없는 이유",
+      "desc": "[한중일 톺아보기-189]“台灣♡Jensen.” 지난 11월 16일 오후 6시, 대만의 상징 타이베이101 외벽에 하트가 등장했습니다. ‘대만은 젠슨을 사랑한다’는 문구를 비롯해 ..",
+      "link": "https://www.mk.co.kr/news/stock/12246976",
+      "pubDate": "2026-12-31T20:20:00.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "[한중일 톺아보기-189]“台灣♡Jensen.” 지난 11월 16일 오후 6시, 대만의 상징 타이베이101 외벽에 하트가 등장했습니다. ‘대만은",
+      "importance": 5
+    },
+    {
+      "title": "“일단 시작해” 하더니 문화청 하나 옮기고 끝 … 일본 부처 지방 이전의 교훈",
+      "desc": "‘용두사미’로 끝난 일본의 중앙부처 이전중앙부처 지방 이전은 일본에서도 2000년대 이후 주요 과제로 제기돼 왔다. 도쿄를 비롯한 수도권 집중화를 막고, 언제 있을지 모를 대형 자..",
+      "link": "https://www.mk.co.kr/news/world/12246972",
+      "pubDate": "2026-12-31T19:47:00.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "‘용두사미’로 끝난 일본의 중앙부처 이전중앙부처 지방 이전은 일본에서도 2000년대 이후 주요 과제로 제기돼 왔다. 도쿄를 비롯한 수도권 집중화",
+      "importance": 5
+    },
+    {
+      "title": "무주택은 ‘숏’ 다주택은 ‘롱’ … 2027년 내 집 포지션 점검표",
+      "desc": "기로에 선 당신에게, 손품노트 새해 편지지금 집을 매수할까, 아니면 더 기다릴까. 강남 집값이 떨어졌다는데 갈아타야 할까. 아니면 있는 것을 지키면서 관망하는 편이 나을까. 새해 ..",
+      "link": "https://www.mk.co.kr/news/realestate/12246919",
+      "pubDate": "2026-12-31T19:45:00.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "기로에 선 당신에게, 손품노트 새해 편지지금 집을 매수할까, 아니면 더 기다릴까. 강남 집값이 떨어졌다는데 갈아타야 할까. 아니면 있는 것을 지",
+      "importance": 5
+    },
+    {
+      "title": "“돈 아끼려고 마트 갔더니 입장료 내라?” … 전 세계 홀린 변호사의 장사법",
+      "desc": "코스트코분명히 산 게 별로 없는데 계산대에 찍힌 금액은 어느새 10만원을 훌쩍 넘긴다. 큰맘 먹고 소고기를 산 것도, 비싼 와인을 한 병 담은 것도 아닌데 말이다. 영수증을 찬찬히..",
+      "link": "https://www.mk.co.kr/news/stock/12246977",
+      "pubDate": "2026-12-31T19:30:00.000Z",
+      "source": "매일경제",
+      "cat": "경제",
+      "summary": "코스트코분명히 산 게 별로 없는데 계산대에 찍힌 금액은 어느새 10만원을 훌쩍 넘긴다. 큰맘 먹고 소고기를 산 것도, 비싼 와인을 한 병 담은 ",
+      "importance": 5
+    },
+    {
+      "title": "[2027 신년사] 조 의장 \"국회가 개헌 주도…국민주권 강화\" - 더팩트",
+      "desc": "[2027 신년사] 조 의장 \"국회가 개헌 주도…국민주권 강화\" 더팩트",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3WmhiT2gySFllMnk1eHhWRldsVWVIZnRBT215Z2Q0eHg4SllEVzlmMzgxV2ZoMUd4TDhHVzN6alZZUXNzcjlpTnJYZS15VDFHQ3pwd2pPSWrSAVNBVV95cUxOQ2F3d0ZiSE1MUHROZTVXQ1hVY2pNQUVFMjJ6QV9FOWZUMXh0ZWxLb3hLRVczaEw1Q2QxeFJRZHpuSHAzUnNsNUhTRkhLU3ZUQnd2SQ?oc=5",
+      "pubDate": "2026-12-31T15:00:03.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "[2027 신년사] 조 의장 \"국회가 개헌 주도…국민주권 강화\" 더팩트",
+      "importance": 5
+    },
+    {
+      "title": "[2027 신년사] 조정식 국회의장 - 경기신문",
+      "desc": "[2027 신년사] 조정식 국회의장 경기신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqMVVUOGhTS0Qwazl6YWRpZ1RwZHF3NExLLWl2LTJsc0hyNUhVTktzRzRpOXdSZENGc0l3cEhQa0N5TG9EWTVPUUFVNE01a3RyYjJwN2t5ZjZTYk5ZN2lka3p3?oc=5",
+      "pubDate": "2026-12-31T15:00:01.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "[2027 신년사] 조정식 국회의장 경기신문",
+      "importance": 5
+    },
+    {
+      "title": "[신년사] 조정식 의장 “민생효능국회 만들 것…여야 합의로 개헌 논의 주도” - 전자신문",
+      "desc": "[신년사] 조정식 의장 “민생효능국회 만들 것…여야 합의로 개헌 논의 주도” 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2Vlc0SFBGRVlTSVU2S2RCV0ZDSlVKM3FjVlp2QjVQMm9aeDN3RWtya0hGOGM1UmwyQWlyYXhXU1ZVQzF3NVFIYXd2Y0x0Zw?oc=5",
+      "pubDate": "2026-12-31T15:00:00.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "[신년사] 조정식 의장 “민생효능국회 만들 것…여야 합의로 개헌 논의 주도” 전자신문",
+      "importance": 5
+    },
+    {
+      "title": "[신년사] 조정식 국회의장 \"국민 통합의 길 열 것\" - 월요신문",
+      "desc": "[신년사] 조정식 국회의장 \"국민 통합의 길 열 것\" 월요신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yUUpWTHA2T2dGeEhWa1BvcFhnc1hIdTNqWkVOMUVteG1kVEFqOWkxa3NTNWI3QmFMUjNIN19mYm56ZkZFcG1MQ2kxd3BQeUFibmxtbUJVclFJbEFuaTJKMC1meHMxNk5xcnc?oc=5",
+      "pubDate": "2026-12-31T15:00:00.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "[신년사] 조정식 국회의장 \"국민 통합의 길 열 것\" 월요신문",
+      "importance": 5
+    },
+    {
+      "title": "[투나잇이슈] 여야, 일몰법 처리 벼랑 끝 합의…5건 국회 통과 - 연합뉴스TV",
+      "desc": "[투나잇이슈] 여야, 일몰법 처리 벼랑 끝 합의…5건 국회 통과 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMWVhazhiM1ExUEFWcEZ3Qm5rQ3d5dWRpcUdwMV9pbVpfX05xenlqdVJVR09YdWQxVGVYWHZVaUpVNHpTcy05Z0RMbjlBekR4TUtXU1lUcjZDdF9iMzBDQUx5TGZaTkk?oc=5",
+      "pubDate": "2026-12-31T13:48:00.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "[투나잇이슈] 여야, 일몰법 처리 벼랑 끝 합의…5건 국회 통과 연합뉴스TV",
+      "importance": 5
+    },
     {
       "title": "“언제까지 당비로 연명쇼”…배현진, 장동혁 향해 직격탄",
       "desc": "국민의힘이 31일 배현진 의원에 대한 ‘당원권 정지 1년’ 징계를 무효로 본 1심 판결에 불복해 항소했다. 그러자 배 의원은 장동혁 대표를 향해 “언제까지 당원들의 당비로 당 대표..",
@@ -24,143 +214,23 @@
       "importance": 5
     },
     {
-      "title": "“소련 전투기와 7대 1로 싸웠지”…101살의 6·25 영웅, 한국 온다",
-      "desc": "엘머 로이스 윌리엄스 미국 해군 대령 정미년 1월 6·25전쟁 영웅으로 선정6·25전쟁 당시 동해 상공에서 소련 전투기 7대에 홀로 맞서 4대를 격추한 엘머 로이스 윌리엄스 미국 ..",
-      "link": "https://www.mk.co.kr/news/society/12247495",
-      "pubDate": "2026-12-31T13:06:06.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "엘머 로이스 윌리엄스 미국 해군 대령 정미년 1월 6·25전쟁 영웅으로 선정6·25전쟁 당시 동해 상공에서 소련 전투기 7대에 홀로 맞서 4대를",
+      "title": "[fn광장] 국회라는 공유지의 비극 - 파이낸셜뉴스",
+      "desc": "[fn광장] 국회라는 공유지의 비극 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iNjFQRFNwRlUtaDZkRWV0SWlWajNRM2c5YmNXWTJuMlpRWVNlellrdmRUcEFPc0xpUXdhMkNUdERncVFqeWdpR2k1NXdieExhekFiR1hoMVcydw?oc=5",
+      "pubDate": "2026-12-31T08:49:27.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "[fn광장] 국회라는 공유지의 비극 파이낸셜뉴스",
       "importance": 5
     },
     {
-      "title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
-      "desc": "금연 구역인 인천국제공항 터미널 내부에서 버젓이 전자담배를 피우는 것으로 보이는 영상이 사회관계망서비스(SNS)에 올라왔다. 공항 곳곳에서 실내 흡연을 목격했다는 증언까지 잇따르자..",
-      "link": "https://www.mk.co.kr/news/society/12247481",
-      "pubDate": "2026-12-31T12:44:27.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "금연 구역인 인천국제공항 터미널 내부에서 버젓이 전자담배를 피우는 것으로 보이는 영상이 사회관계망서비스(SNS)에 올라왔다. 공항 곳곳에서 실내",
-      "importance": 5
-    },
-    {
-      "title": "블랙핑크보다 한 등급 높다…英 국왕 훈장 받는 한국인 과학자 누구?",
-      "desc": "김명식 임피리얼칼리지런던 교수, 명예 OBE 수훈한국인 양자과학자 김명식 영국 임피리얼칼리지런던 물리학과 교수가 찰스 3세 영국 국왕이 수여하는 대영제국훈장을 받는다. 영국 정부가..",
-      "link": "https://www.mk.co.kr/news/business/12247479",
-      "pubDate": "2026-12-31T12:41:56.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "김명식 임피리얼칼리지런던 교수, 명예 OBE 수훈한국인 양자과학자 김명식 영국 임피리얼칼리지런던 물리학과 교수가 찰스 3세 영국 국왕이 수여하는",
-      "importance": 5
-    },
-    {
-      "title": "“5000원인 줄 알았는데 5억”…임영웅 꿈 꾼 당첨자 또 나왔다",
-      "desc": "가수 임영웅이 꿈에 나타나 장사가 잘되도록 해주겠다며 행운을 빌어준 뒤 즉석복권 1등에 당첨돼 5억원을 받게 된 사연이 공개됐다. 임영웅이 나오는 꿈을 꾼 뒤 5억원에 당첨됐다는 ..",
-      "link": "https://www.mk.co.kr/news/society/12247470",
-      "pubDate": "2026-12-31T12:10:02.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "가수 임영웅이 꿈에 나타나 장사가 잘되도록 해주겠다며 행운을 빌어준 뒤 즉석복권 1등에 당첨돼 5억원을 받게 된 사연이 공개됐다. 임영웅이 나오",
-      "importance": 5
-    },
-    {
-      "title": "“운전 배운 적도 없는데”…테슬라 몰고 주차장 완주한 제미나이",
-      "desc": "구글의 범용 인공지능(AI) ‘제미나이 4 카본’이 별도의 운전 훈련 없이 테슬라 전기차를 몰고 주차장에 마련된 두 코스를 모두 완주했다. 실험에 참여한 범용 AI 모델 8개 가운..",
-      "link": "https://www.mk.co.kr/news/world/12247462",
-      "pubDate": "2026-12-31T11:44:52.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "구글의 범용 인공지능(AI) ‘제미나이 4 카본’이 별도의 운전 훈련 없이 테슬라 전기차를 몰고 주차장에 마련된 두 코스를 모두 완주했다. 실험",
-      "importance": 5
-    },
-    {
-      "title": "AI가 김정은 살찌운다…북한, 해킹으로 10조원어치 코인 탈취",
-      "desc": "北, 올해 사상최대 74억弗 가상화폐 탈취미국 연방수사국(FBI) 채용 사이트에서 백악관 직원 등 10만명 이상의 인사 기록이 유출됐다. 미 전쟁부(옛 국방부)는 해커가 1년간 군..",
-      "link": "https://www.mk.co.kr/news/world/12247460",
-      "pubDate": "2026-12-31T11:39:01.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "北, 올해 사상최대 74억弗 가상화폐 탈취미국 연방수사국(FBI) 채용 사이트에서 백악관 직원 등 10만명 이상의 인사 기록이 유출됐다. 미 전",
-      "importance": 5
-    },
-    {
-      "title": "캄보디아서 구금됐던 경주시 공무원·통역사 석방…18일 만에 풀려나",
-      "desc": "캄보디아에서 구금됐던 경주시 소속 공무원과 계절근로자 유치 협력업체 통역사 등 한국인 2명이 18일 만에 풀려났다. 31일 경북 경주시는 캄보디아 사법당국이 불구속 전환을 결정함에..",
-      "link": "https://www.mk.co.kr/news/society/12247456",
-      "pubDate": "2026-12-31T11:30:31.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "캄보디아에서 구금됐던 경주시 소속 공무원과 계절근로자 유치 협력업체 통역사 등 한국인 2명이 18일 만에 풀려났다. 31일 경북 경주시는 캄보디",
-      "importance": 5
-    },
-    {
-      "title": "내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”",
-      "desc": "서울시, 전월세 안정 위한 4대 대책 발표 정비사업 이주 관리 대상 67곳→137곳 청년·신혼부부에 1.2만가구 공공주택 공급 소형 오피스텔 주택 수 산정 제외 등 정부에 건의서울..",
-      "link": "https://www.mk.co.kr/news/realestate/12247451",
-      "pubDate": "2026-12-31T11:13:19.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "서울시, 전월세 안정 위한 4대 대책 발표 정비사업 이주 관리 대상 67곳→137곳 청년·신혼부부에 1.2만가구 공공주택 공급 소형 오피스텔 주",
-      "importance": 5
-    },
-    {
-      "title": "“일본서 맥주 한 잔 마시고 의식 잃었는데 눈 떠보니 884만원 결제돼”",
-      "desc": "일본의 한 술집에서 맥주 한 잔을 마신 외국인 관광객이 의식을 잃은 사이 신용카드로 880만원이 넘는 금액이 결제되는 사건이 발생했다. 31일 일본 산케이신문에 따르면 이달 중순 ..",
-      "link": "https://www.mk.co.kr/news/world/12247444",
-      "pubDate": "2026-12-31T11:08:55.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "일본의 한 술집에서 맥주 한 잔을 마신 외국인 관광객이 의식을 잃은 사이 신용카드로 880만원이 넘는 금액이 결제되는 사건이 발생했다. 31일 ",
-      "importance": 5
-    },
-    {
-      "title": "트럼프 신년회에 정용진 뜬다…머스크와 만나서 무슨 얘기 나눌까",
-      "desc": "일본·대만 경제인과 투자협의 AI 데이터센터 이어 협력 확대정용진 신세계그룹 회장이 미국 플로리다 마러라고에서 도널드 트럼프 미국 대통령의 신년맞이 행사에 참여해 일론 머스크 스페..",
-      "link": "https://www.mk.co.kr/news/business/12247375",
-      "pubDate": "2026-12-31T10:26:41.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "일본·대만 경제인과 투자협의 AI 데이터센터 이어 협력 확대정용진 신세계그룹 회장이 미국 플로리다 마러라고에서 도널드 트럼프 미국 대통령의 신년",
-      "importance": 5
-    },
-    {
-      "title": "“부모님 모시고 살면 60만원 드려요”…새해 효도수당 확대하는 이곳",
-      "desc": "충북 제천시가 내년부터 80세 이상 부모를 모시고 사는 46~64세 시민에게 연간 최대 60만원의 효도수당을 지급한다. 제천시는 그동안 4세대 이상이 함께 사는 가정에만 지급하던 ..",
-      "link": "https://www.mk.co.kr/news/society/12247349",
-      "pubDate": "2026-12-31T10:05:20.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "충북 제천시가 내년부터 80세 이상 부모를 모시고 사는 46~64세 시민에게 연간 최대 60만원의 효도수당을 지급한다. 제천시는 그동안 4세대 ",
-      "importance": 5
-    },
-    {
-      "title": "“왜 나만 당첨 안돼, 조작이냐”…애꿎은 복권방에 시너 뿌린 50대",
-      "desc": "로또에 당첨되지 않은 데 불만을 품고 단골 복권방에 시너를 뿌린 50대 남성이 경찰에 붙잡혔다. 경기 남양주남부경찰서는 31일 현주건조물방화예비 혐의로 50대 남성 A씨를 붙잡아 ..",
-      "link": "https://www.mk.co.kr/news/society/12247348",
-      "pubDate": "2026-12-31T10:05:10.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "로또에 당첨되지 않은 데 불만을 품고 단골 복권방에 시너를 뿌린 50대 남성이 경찰에 붙잡혔다. 경기 남양주남부경찰서는 31일 현주건조물방화예비",
-      "importance": 5
-    },
-    {
-      "title": "[포토] 함께 모여 혹한 견디는 양처럼…화합하는 새해 되길",
-      "desc": "",
-      "link": "https://www.mk.co.kr/news/society/12247341",
-      "pubDate": "2026-12-31T09:59:16.000Z",
-      "source": "매일경제",
-      "cat": "경제",
-      "summary": "",
-      "importance": 5
-    },
-    {
-      "title": "임웅순 외교부장관, '조나단 크라이스-톰킨스' 미국 알래스카 주지사 면담 - 누리일보",
-      "desc": "임웅순 외교부장관, '조나단 크라이스-톰킨스' 미국 알래스카 주지사 면담 누리일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoc2VlcUZrU2xRWEt0X2lpOFhvblp3Q3N3MldpRDRBX1NVUjdFR2N4M1NKTXlEUUJseWwxWWpNOWFZcUZ4QmdVQ084aHF1d2o4NkhXN09UYUVWbER4WndOU1RR?oc=5",
-      "pubDate": "2026-12-31T09:50:37.000Z",
-      "source": "Google 국제",
-      "cat": "국제",
-      "summary": "임웅순 외교부장관, '조나단 크라이스-톰킨스' 미국 알래스카 주지사 면담 누리일보",
+      "title": "양주소방서, 어린이 불조심 포스터 공모전 경기도지사 장려상 시상 - 내외뉴스통신",
+      "desc": "양주소방서, 어린이 불조심 포스터 공모전 경기도지사 장려상 시상 내외뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvZXdFcmZtQmlVanNMWW1obUt6c0wtRUFLbUtRV19fbFRZTVJmd3V0ak9YVjQxeHp3V1hMTEh5ZTJUYTVvcl9NM21iMEM4b1hPLTdOT3hlOWdia3UtQ3FEd3NrSVYxd3Etdk1GRtIBcEFVX3lxTE9kZE82Qkx5Q01uYTZycHdfVXJBMGtXMHEzR0pxc1BubWFfN3R0MlduOE96dWlPdU85SktBWTAxREpPNE50eU9xTldjS0dOLUNObkhCdS1UZno3VVZMem5ab2Y4cEVLanp5ZFBlUHBYbEk?oc=5",
+      "pubDate": "2026-12-31T07:27:00.000Z",
+      "source": "Google 사회",
+      "cat": "사회",
+      "summary": "양주소방서, 어린이 불조심 포스터 공모전 경기도지사 장려상 시상 내외뉴스통신",
       "importance": 5
     },
     {
@@ -174,63 +244,33 @@
       "importance": 5
     },
     {
-      "title": "젠슨 황 스캔들에 엔비디아 '흔들'…구글·오픈AI, 자체 칩 생태계 확장 - 블로터",
-      "desc": "젠슨 황 스캔들에 엔비디아 '흔들'…구글·오픈AI, 자체 칩 생태계 확장 블로터",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Jby1IODBGWU9vMzY4Vi1fNG1KX2xKZks0ckZTX1Z2WU9ocXBPaGt1QWxuS1JhcGxjeF9QVklsa3ctNm1RNkJOUmZkRnAweTVfbk1oaVFSUTE0ZDlEY3ZSWEEwRzVxMVVf0gFsQVVfeXFMT0dra1E2SXpTTXAwT1ROYVVMTVVzYnVjM1E4OFEzNmkwdlpxVHVRbnRJejZnc3NMWDhza0pxaFV1SFhZR0dkYkFsUlhOTWZpYUpzbWVNeGNwQzhXWWcxLVUzZDRobnRLTFBDOFVC?oc=5",
-      "pubDate": "2026-12-31T06:00:00.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "젠슨 황 스캔들에 엔비디아 '흔들'…구글·오픈AI, 자체 칩 생태계 확장 블로터",
+      "title": "野 \"국회의장, 일몰법 3건 즉시 이송하라\" - 국제뉴스",
+      "desc": "野 \"국회의장, 일몰법 3건 즉시 이송하라\" 국제뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QMGFub01JQ0lTeWFzMGFxWkwzNWE3emNjRWJDbzlQR19RU085WG11R0gwMUhTRVR4cGFUcVRYOURSSmZiQk1IOUF1U2ZRVElCN3dxNldwRU5mUXZ3QzBITFRwUnVacnJvbk9pajN3?oc=5",
+      "pubDate": "2026-12-31T05:48:53.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "野 \"국회의장, 일몰법 3건 즉시 이송하라\" 국제뉴스",
       "importance": 5
     },
     {
-      "title": "\"한국은 세계 미래의 예고편…삼성·하이닉스發 'AI 부르주아' 등장\" [IT썰] - 머니투데이",
-      "desc": "\"한국은 세계 미래의 예고편…삼성·하이닉스發 'AI 부르주아' 등장\" [IT썰] 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85eFFmdzc5TjB4M2tlRWthS2dDZ3NrYXNvaURFZ0tvc0NpNUFSYzZ6RlRmdVB4X0FpN1o4RURRN19mQms4WWxNMGNRRkE5Zy1oZkM2QzBtYUlKRUtqa2NjUE96V25CeXPSAWxBVV95cUxPOUhadEZBYUpRSmdOSlBhNmdFNkVHY2pOOHVyeGhmTmlZR1oyVkVLQ1BCQzVLT1hMVTZqdGtvNUNtdU1TZjd0OGM2SEZmdWdpell5bm9PZWJzVkkxek1sMmc0aFMxNVg5YTZDTGM?oc=5",
-      "pubDate": "2026-12-31T05:57:11.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "\"한국은 세계 미래의 예고편…삼성·하이닉스發 'AI 부르주아' 등장\" [IT썰] 머니투데이",
+      "title": "[단독] 타협 실종된 여의도… 두 달에 한 번꼴로 법정 문 두드렸다 - 조선일보",
+      "desc": "[단독] 타협 실종된 여의도… 두 달에 한 번꼴로 법정 문 두드렸다 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEpXMWZ0a05ncFRGRDJDR2lycmxXckJubVFWeGQtUElBSWd4eFNjbWpOcTRyMnFJRC1wYXJjTjU1X0JKd3JobnhGM2lfS1hKRXhZMW1vbEVPSXpuaDkzZWFyb2lrNXMyRTg4Ymw4X25BLV8yNGRpSC1TbWpXaFhZUGNrUDV2QQ?oc=5",
+      "pubDate": "2026-12-31T05:35:25.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "[단독] 타협 실종된 여의도… 두 달에 한 번꼴로 법정 문 두드렸다 조선일보",
       "importance": 5
     },
     {
-      "title": "한·중 연예인, 하이난에서 야구·축구·골프로 맞붙는다 - 위키트리",
-      "desc": "한·중 연예인, 하이난에서 야구·축구·골프로 맞붙는다 위키트리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QajZhcU5WOTR4d3VOWXpnOGNtZWlsOEkzdnUtdXo3d0poNlpwNkpFYV9IZnNQWjNmbWpON3lsSUZSQlYxQzlRT0tRWGVnM0w1UTM4emtB?oc=5",
-      "pubDate": "2026-12-31T05:45:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "한·중 연예인, 하이난에서 야구·축구·골프로 맞붙는다 위키트리",
-      "importance": 5
-    },
-    {
-      "title": "[심층분석] 2027 달러·금리·환율 그리고 한국 경제 - 수도시민경제",
-      "desc": "[심층분석] 2027 달러·금리·환율 그리고 한국 경제 수도시민경제",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91N3JqZXBtSkVYVnVDVkJiOXd0VnhGYnNJekRNeTFFMkxBWTVfbHVOOVE5Z083TmZ4dTZLdnhKVUg4dlRaT0twVzQxVzA0RFBYTEFJ?oc=5",
-      "pubDate": "2026-12-31T01:18:28.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "[심층분석] 2027 달러·금리·환율 그리고 한국 경제 수도시민경제",
-      "importance": 5
-    },
-    {
-      "title": "[2026년 10대 뉴스] IT·전자·통신_반도체 초호황부터 AI 커닝까지…기술 발전의 명과 암 - 이지경제",
-      "desc": "[2026년 10대 뉴스] IT·전자·통신_반도체 초호황부터 AI 커닝까지…기술 발전의 명과 암 이지경제",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12dERhMFNOcC1uOVkta2o2RXRLVnJYZzVhQ2pyaFdnNXdfcnB4NDd1YkhmUWt6dVZ3MmZfaUpmak1Fb3Q2b2hLd2FVaWxzNzlZZndxczV4T2s2c1pnaE9LdW1ZT0Fpb1hzTFNIN2RR?oc=5",
-      "pubDate": "2026-12-31T01:00:00.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "[2026년 10대 뉴스] IT·전자·통신_반도체 초호황부터 AI 커닝까지…기술 발전의 명과 암 이지경제",
-      "importance": 5
-    },
-    {
-      "title": "[2026 경제 결산 ⑩] 고환율 시대의 대한민국…강달러와 금리의 덫에 빠진 한국 경제 - https://www.climatepol.com/",
-      "desc": "[2026 경제 결산 ⑩] 고환율 시대의 대한민국…강달러와 금리의 덫에 빠진 한국 경제 https://www.climatepol.com/",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNTlFkYXlSVGlUZ0YzVW1uS1QxTzNpUE9lOW1GOG5oaGQyN2VWN2pvME16RWlZSDFud3JsU0NIc2xNOW1YVmdzYXFLVk9sanZVZTFKZ2hoVzVHcnFmaHFPR2g3QVBHZWlRbkw4RA?oc=5",
-      "pubDate": "2026-12-31T00:34:33.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "[2026 경제 결산 ⑩] 고환율 시대의 대한민국…강달러와 금리의 덫에 빠진 한국 경제 https://www.climatepol.com/",
+      "title": "李대통령 \"정치갈등에 국가미래 망쳐선 안돼\"…국회에 일몰법 처리 촉구 - 매일신문",
+      "desc": "李대통령 \"정치갈등에 국가미래 망쳐선 안돼\"…국회에 일몰법 처리 촉구 매일신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IUVRmVEZXQ0o5cnU2Y1hYVnQxRHBnaFhvaXltUm1fOHFJdGxVN1BRNC1PanlUbVNFQWVxZUNaNDhpRkJjUlFXaEtMdzZlU0tHNkgzTllVN21tRzBZSW5kdTFB?oc=5",
+      "pubDate": "2026-12-31T05:29:02.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "李대통령 \"정치갈등에 국가미래 망쳐선 안돼\"…국회에 일몰법 처리 촉구 매일신문",
       "importance": 5
     },
     {
@@ -244,26 +284,6 @@
       "importance": 5
     },
     {
-      "title": "한미반도체, AI 반도체 성장 결실 나눈다…직원당 1.3억 자사주 - 한스경제",
-      "desc": "한미반도체, AI 반도체 성장 결실 나눈다…직원당 1.3억 자사주 한스경제",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZZ3JnRV9XNXRWWjBjVkRPWE5QWFNGQXhIR3RBUERtTHlTQjNucnNiZGpDb0V5YzNONHVxQ1FWT0hiUkR5dlJ3dGVQU196b0xpS19tNXRkTDJzbzlPMkZVMDctQUk1TWozRnlF0gFvQVVfeXFMUFUtSWNHbDVwMVp1anE3ams1ZnBlbFF0N1ZFR2wtME1OR1ZPT1Nfb2htVDhMOFBwNUN4cUZ0RFRWVXExNUJCUy1wamQyenBoU0o4YXVkVlBIWXo1Ml8xdFRMYWZkT3lXZWljNUxZTW9B?oc=5",
-      "pubDate": "2026-12-30T23:35:24.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "한미반도체, AI 반도체 성장 결실 나눈다…직원당 1.3억 자사주 한스경제",
-      "importance": 5
-    },
-    {
-      "title": "오라클, 오픈AI 자체 AI칩 구매에 21조원 조달...엔비디아 의존도 낮춘다 - M이코노미뉴스",
-      "desc": "오라클, 오픈AI 자체 AI칩 구매에 21조원 조달...엔비디아 의존도 낮춘다 M이코노미뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00aTN6SHFsZVRBMHhHNWNqQmJ3QXVLai1OS3RESU11ODlZLThWSVJTQ01nZG5zLW9ZbWE1ZUs4U18tZ2ttTi15c0xuUUhYbGxsU2tLWl9NakRCbUV4c2xtVkppcktwcFU?oc=5",
-      "pubDate": "2026-12-30T23:25:23.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "오라클, 오픈AI 자체 AI칩 구매에 21조원 조달...엔비디아 의존도 낮춘다 M이코노미뉴스",
-      "importance": 5
-    },
-    {
       "title": "중국의 외교 전략 성과와 방향…국제 정세 심포지엄 기조연설 - 자주시보",
       "desc": "중국의 외교 전략 성과와 방향…국제 정세 심포지엄 기조연설 자주시보",
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE05TFdzeXctQkR2REdWWEdfQWZDNEd3dnpCSnBPWHdxNGoxYlBWNno5U2VISFFUMmtWanpsbGhrb3RnUkk?oc=5",
@@ -274,16 +294,6 @@
       "importance": 5
     },
     {
-      "title": "이슈 픽 쌤과 함께, 2027년 한국 경제 변수 4가지 조명 - 재경일보",
-      "desc": "이슈 픽 쌤과 함께, 2027년 한국 경제 변수 4가지 조명 재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vWGtwekVfTi1wUXZTYkViT01ZRjUxYkxidmVneTVwelhXQ0xXeEsxdzljQ2xBRGR0Q3hyeGVHdEYxek5ZNFpRcm12bw?oc=5",
-      "pubDate": "2026-12-30T17:49:00.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "이슈 픽 쌤과 함께, 2027년 한국 경제 변수 4가지 조명 재경일보",
-      "importance": 5
-    },
-    {
       "title": "어제의 사건·사고 브리핑 ｜ 2026년 12월 30일 - 데일리25",
       "desc": "어제의 사건·사고 브리핑 ｜ 2026년 12월 30일 데일리25",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aTU9ydERrcVVmTzAteGZpV1hLVzFFNmxmeUlTYUtGakoxUkVqTXhLcWhHeUV5STh1RG1JNzA3RndGWVNDT1hpbzhlRTI0QXdLbnR5OVI0R2xjVzBGMmxsZ1M2NUZ0TzRqZVY3eXNR?oc=5",
@@ -291,6 +301,16 @@
       "source": "Google 사회",
       "cat": "사회",
       "summary": "어제의 사건·사고 브리핑 ｜ 2026년 12월 30일 데일리25",
+      "importance": 5
+    },
+    {
+      "title": "대전 초등학교 급식실서 불…조리사 1명 화상 - 충청투데이",
+      "desc": "대전 초등학교 급식실서 불…조리사 1명 화상 충청투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zV1NWRWdTZTdPS2pGZzA1c3BvZEhHbFYyTUtwb0RKRXNaNDRnd0dYcXpDT1ZPVU1wWl9Dd3RZdV9VQ19HLXBOVl9pamdqMl9OaXNtUS11TDVMWndXVkt2VnFIb21XUUNJd1BMRVBB?oc=5",
+      "pubDate": "2026-12-30T13:01:33.000Z",
+      "source": "Google 사회",
+      "cat": "사회",
+      "summary": "대전 초등학교 급식실서 불…조리사 1명 화상 충청투데이",
       "importance": 5
     },
     {
@@ -311,6 +331,16 @@
       "source": "Google 사회",
       "cat": "사회",
       "summary": "낙석사고 발생 ‘위험천만' 자전거도로 경남일보",
+      "importance": 5
+    },
+    {
+      "title": "국회 들락이는 대기업 직원들 \"로비스트 등록해야\"... 정부 첫 로비규제법 추진 - 한국일보",
+      "desc": "국회 들락이는 대기업 직원들 \"로비스트 등록해야\"... 정부 첫 로비규제법 추진 한국일보",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Zd0xsQ1hEdURWVkRxMnViaXVESVRUY1Z2VDdQX202OUxiNVctbzA0NW5lUnFlMFZrLXRFbUNlVUdBLVJ3NFlwOWtwdmd6QkxrNDA2Y0s4R2ozTFZzYi1MLWVUWG9OcFVBa1NhdTBR0gFzQVVfeXFMT1BhcUNMSklCd1dWdzI3MDhLdllnZlByWkZUajYxRmZSMEJqclMzWGpGbzBzakNJekRQbGZCSmRrdl9YUGdjR2U4YlhqeGw2VDlnMkUyWDZTb284cHVMajNSZWxIRWtfaGQ1UUhvWDN1R3ZiTQ?oc=5",
+      "pubDate": "2026-12-30T09:30:00.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "국회 들락이는 대기업 직원들 \"로비스트 등록해야\"... 정부 첫 로비규제법 추진 한국일보",
       "importance": 5
     },
     {
@@ -354,36 +384,6 @@
       "importance": 5
     },
     {
-      "title": "‘한국 축구 월드컵 조별리그 탈락’… 올해 국내 스포츠 최고의 뉴스 - 부산일보",
-      "desc": "‘한국 축구 월드컵 조별리그 탈락’… 올해 국내 스포츠 최고의 뉴스 부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiWnBZb2s2aDB0NU5mV1A0dHZVYnNiSDFpOUN5NlE3ODY3SmgwNlMzVXpONlBsb3gyLXF5RW00SVJEamo4eWpKZ2F0U2dkc2RtSnViV2h3cHhJc0pHbER0MmlObVIzSHppXzYxZWN5OUEzZ0hX?oc=5",
-      "pubDate": "2026-12-30T05:22:33.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "‘한국 축구 월드컵 조별리그 탈락’… 올해 국내 스포츠 최고의 뉴스 부산일보",
-      "importance": 5
-    },
-    {
-      "title": "BNK금융, 금융권 첫 국산 AI 반도체 서버 도입…퓨리오사AI ‘레니게이드’ 적용 - 청년투데이",
-      "desc": "BNK금융, 금융권 첫 국산 AI 반도체 서버 도입…퓨리오사AI ‘레니게이드’ 적용 청년투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWdFQ3NVRFME5QMXFvU0F1MEVQV1ZEeWJxQloycG9peHk5bGNyTkN6S0o2NjUwWGxLcVR3bUpPSU9kY3lHOHZZd2JPUXg5dWNLNXE3UHBlMW1aVnhDaTdMb1hpQlVyV1plYUE?oc=5",
-      "pubDate": "2026-12-30T05:19:26.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "BNK금융, 금융권 첫 국산 AI 반도체 서버 도입…퓨리오사AI ‘레니게이드’ 적용 청년투데이",
-      "importance": 5
-    },
-    {
-      "title": "축구는 월드컵 충격, 야구는 선풍적 인기…격동의 2026년 韓 스포츠 [2026 결산①] - 쿠키뉴스",
-      "desc": "축구는 월드컵 충격, 야구는 선풍적 인기…격동의 2026년 韓 스포츠 [2026 결산①] 쿠키뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ILVJ3TFNKd0hpT05wdUE4WkVUS01kcG52TnRONTdWOXRoWEpWS0EtUFVBQTJUU1ZJUUNNY3J2TE9tX3FFUXB3TlhJYk9kN0pJM0RfMVNma2YtaktXNTVpa2c1Zw?oc=5",
-      "pubDate": "2026-12-30T02:24:19.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "축구는 월드컵 충격, 야구는 선풍적 인기…격동의 2026년 韓 스포츠 [2026 결산①] 쿠키뉴스",
-      "importance": 5
-    },
-    {
       "title": "[글로벌 이슈와 북한] APEC 이후 북한의 외교전략과 한국의 대응 - 데일리NK",
       "desc": "[글로벌 이슈와 북한] APEC 이후 북한의 외교전략과 한국의 대응 데일리NK",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkMWlqX3ZMUFA2ZXJMZWhqZ1lPUk5FQ29YNVZoeDhxYjNHY01lc0w1cUt6NS13VUJsT1p0TWlFWXlZbTRVWm5VVE9ITQ?oc=5",
@@ -394,33 +394,13 @@
       "importance": 5
     },
     {
-      "title": "[ETF 열전-2026 결산②] 레버리지의 반전…1년 승자는 일반형 - 뉴스웍스",
-      "desc": "[ETF 열전-2026 결산②] 레버리지의 반전…1년 승자는 일반형 뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PZmJGdENtNy04M3g5eTBqS3RUcDQ2RlNKN0FLQklpV2h1Sk1RdktFOUlYNmpmTmx5SUptV2t2RGVMYVBHSDNjOEhjN0czcTVYY0xRVXRUS0otSC1iTTg0YVYxb2VULTVkWkYzT3lqYw?oc=5",
-      "pubDate": "2026-12-30T01:34:14.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "[ETF 열전-2026 결산②] 레버리지의 반전…1년 승자는 일반형 뉴스웍스",
-      "importance": 5
-    },
-    {
-      "title": "대전 중구 선화동서 화재…구청 “우회 당부” - 굿모닝충청",
-      "desc": "대전 중구 선화동서 화재…구청 “우회 당부” 굿모닝충청",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54SVFUOHlQVWtvSmg3aXlsaExxZ2VORzhTVDlQcnZQTGM4dS1aTHNQNTNEdmV6S01nelhtVFZsdEczdTJaNk1ESVZoYlNUOVoteFhfbFdPekUyeEszUW1OYVdkTWwxSy1VdTJGcEJHcHkxdw?oc=5",
-      "pubDate": "2026-12-30T01:02:54.000Z",
-      "source": "Google 사회",
-      "cat": "사회",
-      "summary": "대전 중구 선화동서 화재…구청 “우회 당부” 굿모닝충청",
-      "importance": 5
-    },
-    {
-      "title": "美 국채금리 상승에도 환율, 1330원대 중반 등락 - 아주경제",
-      "desc": "美 국채금리 상승에도 환율, 1330원대 중반 등락 아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0RnNzVDIyOHNsOTVCVTkzUzBucTR5R0s3Nk9iY3RTcTZGaFF5ZC1MM191RmhDMVc1N0VPd3VMRXJudUlPT0dnQUgwVGVIOTZPbUVwc2duUDRhdw?oc=5",
-      "pubDate": "2026-12-30T00:36:49.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "美 국채금리 상승에도 환율, 1330원대 중반 등락 아주경제",
+      "title": "대화 포기·정치 실종...2026년 국회 성적표는? - YTN",
+      "desc": "대화 포기·정치 실종...2026년 국회 성적표는? YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWN2g3MFBhMDBrSzJLS2Y3TldhZV9uLWJDLW9MYnZKaFZReWZfWHNLV3ozSzZVWTRvTjNPTXl0U0dScm1xWW5pMXQyOGlDZ0RzUW9kRGFmR0UzT2xmeEE?oc=5",
+      "pubDate": "2026-12-30T01:54:00.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "대화 포기·정치 실종...2026년 국회 성적표는? YTN",
       "importance": 5
     },
     {
@@ -444,73 +424,33 @@
       "importance": 5
     },
     {
-      "title": "[AI 대격변 2026] AMD 급부상… 엔비디아 GPU 대안 현실화 - IT조선",
-      "desc": "[AI 대격변 2026] AMD 급부상… 엔비디아 GPU 대안 현실화 IT조선",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIdE0zeW5pQUppYWlfQWRaZjZXQjFKSG9UaFRTTjNfMU5ZT3ZMZng0R1RxZFNnZ2NzWmtpU2lid2YxMm9sZ3owN0lFbmRqcDhhUnFTckZpZzhkWC04Zmc1ZERUQlFVazFTOW9pLTlCVmjSAXRBVV95cUxQWWNLZTZ2SGxxT3dCY3VEVXo2TUdVaTQ1U3hpWHo1Q1hDRnEyc0V2b2hBdE9DTHBaMmxtVjJqMDItNjE1cUI4VU5sV1ZIbUhKSHJkRlZVM2pSa0FheUNQMnJNb1RnTUJfcG9WTHZhRWNXRFR1TA?oc=5",
-      "pubDate": "2026-12-29T20:55:00.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "[AI 대격변 2026] AMD 급부상… 엔비디아 GPU 대안 현실화 IT조선",
+      "title": "대학생이어 고등학생까지 국회 찾아 \"대법원장 탄핵 반대, 정치보복 중단하라\" - 매일신문",
+      "desc": "대학생이어 고등학생까지 국회 찾아 \"대법원장 탄핵 반대, 정치보복 중단하라\" 매일신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CQlEtWEZoZ0czdXowU0lFT3JnUHV3RjBLdW9VbnFFVjFGdFhLc3pQS2VObkI5NUpCSlBZMWhxRzJwUFd2VmhGNlpuYVc0ZzFLTDQwTk1WQktITjhFbnRwZEFn?oc=5",
+      "pubDate": "2026-12-29T11:30:27.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "대학생이어 고등학생까지 국회 찾아 \"대법원장 탄핵 반대, 정치보복 중단하라\" 매일신문",
       "importance": 5
     },
     {
-      "title": "야구는 단골, 축구는 귀환…오키나와 겨울이 뜨겁다 - 스포츠경향",
-      "desc": "야구는 단골, 축구는 귀환…오키나와 겨울이 뜨겁다 스포츠경향",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55eWdNbUxrWXRmMjlxcThCQkZNM2tISW1IV0NNVnB0c1JwanRFTHhzdFNhVWFEYV9QaW5xa2tWUlhrMW1idXYzdnE1MXdsRlpuR2ltZFlIQ1FEQmNsS0HSAWNBVV95cUxQUjZsVmJxbW5rdHlzSjFsMm1NSGJSMkxnRXRNS045alA5V001RWNnNzc5OXlyanpOTERSRzJpM0MzQTJ4cXlKbUhaR0I2aDUtanNCWVZSR3pUSlhKMTd2MXhyZVU?oc=5",
-      "pubDate": "2026-12-29T15:40:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "야구는 단골, 축구는 귀환…오키나와 겨울이 뜨겁다 스포츠경향",
+      "title": "국회 찾은 고등학생들 \"대법원장 탄핵 반대…정치보복 중단하라\" - 연합뉴스",
+      "desc": "국회 찾은 고등학생들 \"대법원장 탄핵 반대…정치보복 중단하라\" 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xWHR4ZDgzQmNra2tRU1NqcG1rTXlZaW55M0JoMFNONXpZQXREekJGck5XQ29JdWxnTHA5czYwMi1KRDZlTWFJeEU3dU5jU0lOYVl0ZUpxa1pPS0XSAWBBVV95cUxOb1kybF80UVFGX0lsTi13Zm9XN29xM3FpdENWUTdKZmU2NXEtVFdoa3dBQ3F1eWV4dWJZZ0ZUeUdiS1VCS25NbjJSNnZQbUg2dllCRG5RaG8tNVZiYURXcVk?oc=5",
+      "pubDate": "2026-12-29T10:14:21.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "국회 찾은 고등학생들 \"대법원장 탄핵 반대…정치보복 중단하라\" 연합뉴스",
       "importance": 5
     },
     {
-      "title": "어제의 사건·사고 브리핑 ｜ 2026년 12월 29일 - 데일리25",
-      "desc": "어제의 사건·사고 브리핑 ｜ 2026년 12월 29일 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uWnJpWllBR25yY1hRdWJ4V3F1RXJkendNcU5pWVlQWUlfR2hTNnlBVW8tSVdZdUxHRHcyRkNieXNFLU1FVFh1eTZJQVhlQUR4TU1HM1NhX3FFYzc5N1o5S0ZsQ2ZDWkRKYm0yZjFR?oc=5",
-      "pubDate": "2026-12-29T15:00:00.000Z",
-      "source": "Google 사회",
-      "cat": "사회",
-      "summary": "어제의 사건·사고 브리핑 ｜ 2026년 12월 29일 데일리25",
-      "importance": 5
-    },
-    {
-      "title": "[2027 체육 전망] 축구협회 '새 수장' 프로야구 '새 제도'…판 바뀌는 2027 한국 체육 - 아주경제",
-      "desc": "[2027 체육 전망] 축구협회 '새 수장' 프로야구 '새 제도'…판 바뀌는 2027 한국 체육 아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TTWI2bTdsRzVPSFpnVEVLamV1R2tMTXpYWnhPaTUtQWt0TmI1MWZoOW5HMFdTVUhyc3hXanBxakgtQXJ4VENfMEFOb0M0aEtHejdGOE84aVpJdw?oc=5",
-      "pubDate": "2026-12-29T15:00:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "[2027 체육 전망] 축구협회 '새 수장' 프로야구 '새 제도'…판 바뀌는 2027 한국 체육 아주경제",
-      "importance": 5
-    },
-    {
-      "title": "‘가성비’ 일본 오키나와…내년 한국 야구·축구팀 몰린다 - 경향신문",
-      "desc": "‘가성비’ 일본 오키나와…내년 한국 야구·축구팀 몰린다 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWc1c5aTlSQU12c2xCaGpXTmdtWU5fWW9ybmZpbzZrQXNOMGpGeEJDaDVSWHNTU1pLOUljdWRnX0RTOUl2QVpzTjJPVXRpZVk1V28tamd0aTI5Z9IBX0FVX3lxTFBKX3hHTnVVeDRIdkJkNGNqYjVWbkRNdG05R1FFanNKWkQ5LUVoSGxVdU1NRGhjX3NJYUlUcl9iYndPaDBtSE9hSFdocEFLYkFGcVVyTVpRQmR3UWtqQXRr?oc=5",
-      "pubDate": "2026-12-29T11:08:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "‘가성비’ 일본 오키나와…내년 한국 야구·축구팀 몰린다 경향신문",
-      "importance": 5
-    },
-    {
-      "title": "칩 넘어 전력·냉각까지... 삼성전자, AI 생태계에 베팅 - 시장경제신문",
-      "desc": "칩 넘어 전력·냉각까지... 삼성전자, AI 생태계에 베팅 시장경제신문",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HTDFJOExDaDdRQ2RjRXcyYjNRZWliX1l6TzRPTHVhTEtfRGFYUG95dTJQbjBCeHJ2VjNxUHluY25jN3hTbDk5dVlpYmRocnJRcUN1R1dnTkw1LUxiU0c2dUxHa04wVk9ZVGl2OGx4cFA?oc=5",
-      "pubDate": "2026-12-29T08:27:42.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "칩 넘어 전력·냉각까지... 삼성전자, AI 생태계에 베팅 시장경제신문",
-      "importance": 5
-    },
-    {
-      "title": "익산서 80대 보행자 차에 치여 숨져 - 전라일보",
-      "desc": "익산서 80대 보행자 차에 치여 숨져 전라일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03MndrUUhwMjZJUk5Pc1UybzZyLW9sNHd4M0szSmROVTRkbDBQdEhIN2NNUFo0WVRyblNSRjBMcFpYUHdvNkhQSzNDZDctYTgxN3UwMWhLQzItUVplVzQ0aG5QYjBOcWU3QWx3VNIBcEFVX3lxTFBIMHF1eG50bzZRRDZlTVJEaWx6SDhaXzJMQnBrQ0JQaGM1U1hBRXlDVFZvTEhIcUQtS3lNdlZUNVdub0J0QTM5Y1dMMDFSZkVCcVV2TEZCZjhBd05zbmZ6dVU4c2JUdTcxVlVRV21waE4?oc=5",
-      "pubDate": "2026-12-29T08:27:10.000Z",
-      "source": "Google 사회",
-      "cat": "사회",
-      "summary": "익산서 80대 보행자 차에 치여 숨져 전라일보",
+      "title": "[단독] 국힘, ‘징계 정치’ 분란에… 대미 의원외교 차질 - 세계일보",
+      "desc": "[단독] 국힘, ‘징계 정치’ 분란에… 대미 의원외교 차질 세계일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0aGxybHZyU2paWHdlZS1zN204NkZKa1ppWWxBdXlpVEV1OTJYQ2xQbWNIX2xYSWhRSGtWZ0FQd0lETWFnZGRaM3lYYWUwRmtiSFFKdWR2OTLSAVdBVV95cUxQYzhxOXZiSDRPcng3NzloaTA5by1hemE2ek5kOGxuaWh0T1pSOHdvSXdDWFZYa2J5cjZJQkVQd1AxSURVMEpON1c1a2w5OTRMekVITEVmSjA?oc=5",
+      "pubDate": "2026-12-29T08:40:00.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "[단독] 국힘, ‘징계 정치’ 분란에… 대미 의원외교 차질 세계일보",
       "importance": 5
     },
     {
@@ -534,6 +474,16 @@
       "importance": 5
     },
     {
+      "title": "민주당, '2027 급변하는 국제 정세와 한국의 외교안보 전략' 토론회 - 서울뉴스통신",
+      "desc": "민주당, '2027 급변하는 국제 정세와 한국의 외교안보 전략' 토론회 서울뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DRzVsbkpZcFg2WnlTa0lST0RrOG9WTEljemNBS080QU01a0dpdjlhNzJrVGpVVVo0di1VT3dIbHVSdVIzRzhGTHFsRFh4Y29oenR6bW5neUR1NVdfOFcxb0JIa1pPcG52a0tr?oc=5",
+      "pubDate": "2026-12-29T06:17:16.000Z",
+      "source": "Google 국제",
+      "cat": "국제",
+      "summary": "민주당, '2027 급변하는 국제 정세와 한국의 외교안보 전략' 토론회 서울뉴스통신",
+      "importance": 5
+    },
+    {
       "title": "전주서 70대 보행자 차에 치여 중상 - 전라일보",
       "desc": "전주서 70대 보행자 차에 치여 중상 전라일보",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mcFFnQWoyZW5VM1h5U1poWkFlNnhrSi1vT3RDcHNHRlh6M3F2a2F6TmZZREdFbzdyMXRjNnRGX2hNOGRkWF9iR3NzMXhrcGpQbHcwODVkeE5MVDR4X29peTY1ZXV5V2dka3BMMGp30gFwQVVfeXFMUFQzZ3ZFbWtqSnpTSm8yVGx2ZXNCcjczdGJYVHQ3THZzSktkcWtfV2htWldzSERITmNad2VsV3lOUmMyMVY0S0ZZaF9BN2lTTE5jYjRDOXRDWUtJTGZEa0tfU2RQMXJqXzJtR3VhWTk1Tg?oc=5",
@@ -544,13 +494,13 @@
       "importance": 5
     },
     {
-      "title": "경기도 내 밤 사이 눈길사고 곳곳서 발생 - 기호일보",
-      "desc": "경기도 내 밤 사이 눈길사고 곳곳서 발생 기호일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uR3BNcUtaWXNOOW94MzFhV01yZFdxUV92NkNCQmlFdU9TLUplQ1RZVl9FM0ZuaGp2UEpMSGZXUTdzaUd0cmd3d3pTMDNVT2V2bFFlTGtEcHkyVFc0WDZfajNBU3hHTy1kY3F6eDRkUQ?oc=5",
-      "pubDate": "2026-12-29T04:44:24.000Z",
-      "source": "Google 사회",
-      "cat": "사회",
-      "summary": "경기도 내 밤 사이 눈길사고 곳곳서 발생 기호일보",
+      "title": "[포토] 민주당 ‘2027 급변하는 국제 정세와 한국의 외교안보 전략 토론회’ - 아시아투데이",
+      "desc": "[포토] 민주당 ‘2027 급변하는 국제 정세와 한국의 외교안보 전략 토론회’ 아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YSVBhRmtnUDJfMWNrSHlOZjdXR1N3ejlEOU1JdGhtd0VpNjF2bnRIVktORlU1TlJTbmhnT0hpdTQwXzFyWVUwcUpfZ3BzQi03SnBvTUw4N05wODBkZUZMQU9PU050Nk5wN25ITUxR?oc=5",
+      "pubDate": "2026-12-29T02:36:28.000Z",
+      "source": "Google 국제",
+      "cat": "국제",
+      "summary": "[포토] 민주당 ‘2027 급변하는 국제 정세와 한국의 외교안보 전략 토론회’ 아시아투데이",
       "importance": 5
     },
     {
@@ -574,16 +524,6 @@
       "importance": 5
     },
     {
-      "title": "中 AI 반도체 산업 '질적 성장'...한국 업계는? - 초이스경제",
-      "desc": "中 AI 반도체 산업 '질적 성장'...한국 업계는? 초이스경제",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80cDVZeUZ2YVBwOVM1UC1ZZHE1dnZtYmJHSE9iWGpNTnhIbW1VN2pxZXhBU0hsZDZBTDhySHZTc1NYZ0tTRkl5bzh0WlJacmZydXd4MFlzZXVXQVNzUDFZU2ZnR0RNdlJqZWROVmhkQdIBc0FVX3lxTFBFZUJqNFJOd0I3dWI1UzVLZzVjcFJ3TkZ4Q1hqYzdmNWl2bEFCOFE2V2dNeVc1SE54akxRVE8wOGtvWUdvQXJpa180SmFDRUFxeGkweUNhVW5DRU1NZHBId3NVV3V2cXRmaFdBMXoxbWcwb1E?oc=5",
-      "pubDate": "2026-12-28T23:51:09.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "中 AI 반도체 산업 '질적 성장'...한국 업계는? 초이스경제",
-      "importance": 5
-    },
-    {
       "title": "국제·남북교류 기관 세종 집결…외교·통일 정책 거점 도약 - 경충일보",
       "desc": "국제·남북교류 기관 세종 집결…외교·통일 정책 거점 도약 경충일보",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHU1l5LWlaSzhUM2hhTTZaWDVtU0lvQloyeVhwWkZGYS1hUVZFaktjSTk4cU4weWlzSFpERDBERHNpRkdCS2dnOHlrbENmYUdOeUczY3J2TVI?oc=5",
@@ -594,16 +534,6 @@
       "importance": 5
     },
     {
-      "title": "bhc, 치킨 1만5000마리의 온기... 야구·축구·골프 아우르는 스포츠 ESG 경영 - STN SPORTS",
-      "desc": "bhc, 치킨 1만5000마리의 온기... 야구·축구·골프 아우르는 스포츠 ESG 경영 STN SPORTS",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NTm1CT25aSmctS0hndVZRaHNDRXFkZWdJRVFWOEJZb0hqUEFxMnNnODY4Y3RyMF90VWdORXFBamFNMXNjWnFXZEZTdWJJdjg0WHlGWkRsUmhZRmM2TUlRZnJZZmhhVVdicnBvRTRjaw?oc=5",
-      "pubDate": "2026-12-28T17:00:22.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "bhc, 치킨 1만5000마리의 온기... 야구·축구·골프 아우르는 스포츠 ESG 경영 STN SPORTS",
-      "importance": 5
-    },
-    {
       "title": "안병천 이사장, 국제문화외교와 인도주의적 실천을 통한 세계평화 비전 제시 - 새한일보",
       "desc": "안병천 이사장, 국제문화외교와 인도주의적 실천을 통한 세계평화 비전 제시 새한일보",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhdGc1YUlhdjRpMFJZN2dZU2tVbmZkbXB3ci1wTkdDUUI0OXF5Z1NKWnBFNlpieHVqWTd6ZmxjWTJJdFdYY1oxeFlIY1ZxZ2dBMnJxQS1DUWZTODVOVUFZZzZwbGdNd9IBakFVX3lxTE9MSWVZQjk1TXFSVzZSNndIdU9mbWRuQ05JcXZ5Snd4bHpYQ2Zpb2VkcVY5aGxIU2dqUktLcHdnNlYtWXVqeE0xN3hiRGc1VTd0SHFRd1dBNHZfT1pzUy0zNFlfVW5La05sNGc?oc=5",
@@ -611,16 +541,6 @@
       "source": "Google 국제",
       "cat": "국제",
       "summary": "안병천 이사장, 국제문화외교와 인도주의적 실천을 통한 세계평화 비전 제시 새한일보",
-      "importance": 5
-    },
-    {
-      "title": "쿠바 공습 충격에 원화 IRS 금리 하락…환율은 1340원 돌파 - OBC 뉴스",
-      "desc": "쿠바 공습 충격에 원화 IRS 금리 하락…환율은 1340원 돌파 OBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqa3N1dEhSZFItZnBWc3VnaHdKY0l4ODYtNV9MU2xWU19ENVIwLUtPX1MtQmZ1eU1YX29mVzVQdTNXTXo1ZWJ6ZmlRdHNCTE1sQnJNQzJPSmNSVXFWb01ZbnpNZHJEV1ViNkE?oc=5",
-      "pubDate": "2026-12-28T10:37:15.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "쿠바 공습 충격에 원화 IRS 금리 하락…환율은 1340원 돌파 OBC 뉴스",
       "importance": 5
     },
     {
@@ -644,6 +564,16 @@
       "importance": 5
     },
     {
+      "title": "경기도 내 밤 사이 눈길사고 곳곳서 발생 - 기호일보",
+      "desc": "경기도 내 밤 사이 눈길사고 곳곳서 발생 기호일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uR3BNcUtaWXNOOW94MzFhV01yZFdxUV92NkNCQmlFdU9TLUplQ1RZVl9FM0ZuaGp2UEpMSGZXUTdzaUd0cmd3d3pTMDNVT2V2bFFlTGtEcHkyVFc0WDZfajNBU3hHTy1kY3F6eDRkUQ?oc=5",
+      "pubDate": "2026-12-28T08:21:00.000Z",
+      "source": "Google 사회",
+      "cat": "사회",
+      "summary": "경기도 내 밤 사이 눈길사고 곳곳서 발생 기호일보",
+      "importance": 5
+    },
+    {
       "title": "경남 청년, 세계 무대에서 외교·국제교류 경험 쌓는다 - 한려투데이",
       "desc": "경남 청년, 세계 무대에서 외교·국제교류 경험 쌓는다 한려투데이",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lUEpQQTRuQTF3MVJUWGtJRGFiUVhhWVU3NVdiUXFydkxwc042QTNSMzJPWkl5a21CaTl6b1V4Mmtic1J0OVNiQkVWTElOUHlRcHdfR1ljME5oeWZOekdQWHNMRXRpZG1fR25wZU93OA?oc=5",
@@ -654,103 +584,13 @@
       "importance": 5
     },
     {
-      "title": "[2027 IT 산업 대전망] 반도체, AI 반도체 호황…메모리·패키징 공급 제약 - 아이티데일리",
-      "desc": "[2027 IT 산업 대전망] 반도체, AI 반도체 호황…메모리·패키징 공급 제약 아이티데일리",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yTnhFbjN5QXgwZnBBLWs5cG9ISVpBcklCWWtTaWRpd0tqaEJUNzVJbVktOTc1RlNRcEFJVEJqaS16S3dqRDlqNnpBUVhFM3hmbC1PSi1OMmV3LUNadjltY1NvQUpOVlJv?oc=5",
-      "pubDate": "2026-12-27T21:50:00.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "[2027 IT 산업 대전망] 반도체, AI 반도체 호황…메모리·패키징 공급 제약 아이티데일리",
-      "importance": 5
-    },
-    {
-      "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\" - 연합뉴스",
-      "desc": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\" 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5",
-      "pubDate": "2026-12-26T20:47:05.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\" 연합뉴스",
-      "importance": 5
-    },
-    {
-      "title": "미식축구·농구·야구의 나라? 미국에 여자 대학배구 '붐' - 한국일보",
-      "desc": "미식축구·농구·야구의 나라? 미국에 여자 대학배구 '붐' 한국일보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOSUhDWU5acG9VQUdCR0sxdTUxdU1pZV9qVEFDei1MRTRlVk9WVk5XamFQRXhzYWwtWkVYMFVYMjI4TjdOSTA5bW1tU1JxMk9WeDIxbnVhV0p1bC1PNzdBclpvS0RjemU2NGpqdGZn0gFzQVVfeXFMUGRwaWhhdTB0NEVKcy10aG5FV09IY2k1SU1WSENOdUdXQ25JbU5LelBfZVRQaU5McVlUYmN2MDBHT2dVUEJjcHpWWUtlZ29QN2s1NjdvbUdIRmY5bWstODJaanhXMGJmQ3FJTXZKbkJ0TWUzdw?oc=5",
-      "pubDate": "2026-12-24T19:30:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "미식축구·농구·야구의 나라? 미국에 여자 대학배구 '붐' 한국일보",
-      "importance": 5
-    },
-    {
-      "title": "SK하이닉스, 13조 AI·반도체 펀드 조성…중장기 성장동력 확보 - 주간한국",
-      "desc": "SK하이닉스, 13조 AI·반도체 펀드 조성…중장기 성장동력 확보 주간한국",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16bW14LVZDYUxmYzY0VzlNNFE0UzNsMkNpNjh5MDA4RUVSekdzXzBUNlFVWXo4ZEk1Qy1WUlYyMTVORHhQbnlub3ZqdE95eTdNWmJlbnp2cnczaUo0R050RGlNY0tKdE9tcmtEY2FrLTfSAXRBVV95cUxPV1RjMS1SMGRGWk1DVTNLckxISWRSZkgzakN2VWM3ZmkzRGVYQ21vTnFlYjl4b0RSMGpKckNEaUJsdFh2QkJMTkdpaEIycU5FdWlBV1FsSTU5RVlKbzRyRTlINWd2ZmNWam9wODBnSm1qMEYtcQ?oc=5",
-      "pubDate": "2026-12-24T05:31:16.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "SK하이닉스, 13조 AI·반도체 펀드 조성…중장기 성장동력 확보 주간한국",
-      "importance": 5
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…“장기 성장 기대” - 투데이신문",
-      "desc": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…“장기 성장 기대” 투데이신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4b0FpaUF0VER5eVI0dXpqbDZ3T1NIZ3Q0WXRtWUhPdnhFQWp4M2FWZWxuOU03dDYzcko3RlN0MnNiNW9BclRpaDRuVGFFakVvUWhUd0dYSm9VZk1vbFByeXpvRGVuVTlSMmJn0gFvQVVfeXFMTlRBWHBvcVhQeUotUnJSbEMxZUw1LW9rVUZHcmd4M3pOYzJyTktsYm5nVkttZjlJNHlTQzA4dThfeWNaNFdKS040TTkwVkQzMG1oWkpRc2FwSkowNHI1OTR2dEt0MVFia0lhTWdreVRj?oc=5",
-      "pubDate": "2026-12-24T02:06:37.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…“장기 성장 기대” 투데이신문",
-      "importance": 5
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 - 산경투데이",
-      "desc": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 산경투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QS3RnTG4zamtIYWJwMTloZGZnVjdZOUtzZl9Na1l5MW50c0hXNWlkdGM0RUFhYmNiMkFxNmUxTmY2UjZfT2VUZnh1c3lqVkJ2eXcxaUpzN1pHbUlkSk1NcTJobThMMl9CcHYxSUhJQ1jSAXRBVV95cUxOMGlRTkhUZmZOMXAyVXNEWXJKc2ktLWk3eGhsQk1UODgtc0thcXNjUWdvM1pCb1p0YjdHbzZNYldyT0ZwZElCeERBSUZfWEY5YmMwdXZhWUVOdUhSYTZOUUswRGlPQlBFNGRNN0M5VzhLYVVUdg?oc=5",
-      "pubDate": "2026-12-23T23:00:16.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 산경투데이",
-      "importance": 5
-    },
-    {
-      "title": "미식축구 뜨고, 야구·축구는 고전 중 - 조선일보",
-      "desc": "미식축구 뜨고, 야구·축구는 고전 중 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb09iSWt0SF9EajBqaDFWTVBWN0luSFowcWhEY2ZoTlJpQWd2MzZidThoUXlPMHdkMmtZVlpndDhYbkF1YTZCLWJvUmM3ZXJLamhhWDdiakZBNDQwQTNGcTZZUWlWSDNuc29xVlBtZHRTY2dBWnVNLVAxaS1HYTZuTWgtT2JsRHNIckttbUVfdnVEcFl1SUNuanMtTHFsZw?oc=5",
-      "pubDate": "2026-12-23T15:40:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "미식축구 뜨고, 야구·축구는 고전 중 조선일보",
-      "importance": 5
-    },
-    {
-      "title": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개 - 연합뉴스",
-      "desc": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxV2R2aWVBckptWjhvS2JxcHZKcDc5aUJJZGtCRXR4QTJVTlFSc1FOREFqV1NzZ2Q5T2xFMzFnZFdtZjNXUEVSRXd3YzlMSmN5SWZzbmlyOHVBTE3SAWBBVV95cUxNQU0zNDdReW5tbDJUYlJyV0M1YUZydi11WFdrNHBQR1BwbDJ5Q2plMEJKSksya0ZlWmFzbFkzU1psSjlpZC1OSDY4S1ZJNmlrUHJfQU14aFEzMThpdWxrWGQ?oc=5",
-      "pubDate": "2026-12-21T08:00:00.000Z",
-      "source": "Google IT",
-      "cat": "IT",
-      "summary": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개 연합뉴스",
-      "importance": 5
-    },
-    {
-      "title": "토스뱅크, 금리·환율 변동 대응력 높인다···인뱅 첫 장외파생상품 인가 - 여성경제신문",
-      "desc": "토스뱅크, 금리·환율 변동 대응력 높인다···인뱅 첫 장외파생상품 인가 여성경제신문",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91VjhFWEVKOUl6cDM5ZTNVeUFLTnFsQTlLcHQyZTIyV0lRSDdaM1dqTWpodVBKcEFMYWJjbHlLY29nWTM0Zm5IWl9PaEFiZTdBSlA0dktRVWZ6a2pHaDhFa1BlU0dLLWF2c3pIM1JBdVhvTE3SAXdBVV95cUxPdTdBakhjTlR1Vm5XUE53UUY3a1dwMU16UU14VVNlNmlxOVJOYmlnREd5dC1iR0VUZXBSQUZ2QjFBcW9wVmRQZGZOdzJjQWJlWldXQjZreTRHaGNKV21mWUF4MThlWW5pX0JKWXluczhPTzFEU3VSbw?oc=5",
-      "pubDate": "2026-12-21T05:18:22.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "토스뱅크, 금리·환율 변동 대응력 높인다···인뱅 첫 장외파생상품 인가 여성경제신문",
-      "importance": 5
-    },
-    {
-      "title": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대 - OBC 뉴스",
-      "desc": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대 OBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY0FpSVJNbDFTVWx6cEpuS2ppLVBvanFUQUZHNTlidFM2Vjk4ZkJHaXp5cWwyMlhuMVlZZ051OWtyUDYzSDlGSjl4TXU0bkRKSVdEVVR4S2lqYXVNbkFRbmRJX1B1MVBsZmc?oc=5",
-      "pubDate": "2026-12-20T08:00:00.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대 OBC 뉴스",
+      "title": "국회에서 열린 대법원장 탄핵 관련 대학사회 토론회 - 연합뉴스",
+      "desc": "국회에서 열린 대법원장 탄핵 관련 대학사회 토론회 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jYWk2VlB1WENDOG1ydmdWZy0tbXZUck5YYmRFSlZCaHJvWC1NWmJ5SGloQVlQX1JGSjktakx3ZmhCTzUxV1pFTUpfMFhSRTVnVGppcVBxSENIRVXSAWBBVV95cUxNNzFyUnJSODREV2lkdTF3VzF1bFFxLTI5VldOaVFEWm5KX0FNNTI2M1pFaUhGdk5hS3h2dTNMZW10SlpEWGpSNVRrQnBvczVKTXpRSEpHSzRBRmc0SGxPN1c?oc=5",
+      "pubDate": "2026-12-28T02:12:22.000Z",
+      "source": "Google 정치",
+      "cat": "정치",
+      "summary": "국회에서 열린 대법원장 탄핵 관련 대학사회 토론회 연합뉴스",
       "importance": 5
     },
     {
@@ -761,146 +601,6 @@
       "source": "Google 국제",
       "cat": "국제",
       "summary": "한국국제협력단 이사장 임명장 전수식 개최 상세보기|장관 외교활동(전 조현 장관) 열린장관실 Mofa.go.kr",
-      "importance": 5
-    },
-    {
-      "title": "축구 넘어 야구·골프까지…삼성 AI TV, 'AI 스포츠 모드'로 스포츠 팬 공략 - 전자신문",
-      "desc": "축구 넘어 야구·골프까지…삼성 AI TV, 'AI 스포츠 모드'로 스포츠 팬 공략 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sRkw2U05jNTdIQXJvOUtfSlpGX1ZEdzF4ekRTUXBGX20ySUd3UFRjUlNHbkY3NjBLUlA0cFhYSG9KeVNELVpBRzEtYW1TZw?oc=5",
-      "pubDate": "2026-12-15T08:00:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "축구 넘어 야구·골프까지…삼성 AI TV, 'AI 스포츠 모드'로 스포츠 팬 공략 전자신문",
-      "importance": 5
-    },
-    {
-      "title": "\"내년 성장률 높은데 금리 내리겠나… 환율은 박스권서 변동성 클 것\" - 조선일보",
-      "desc": "\"내년 성장률 높은데 금리 내리겠나… 환율은 박스권서 변동성 클 것\" 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaU5CWkhOMWJuVTZ0RG9hSi1uRkZfNlpoVWNvSDlRZnZ6UkJuaEhzb0VzUDBMQU1Da0U4elRRdE1Pb2NILV9DMG1oYVhRemVHWkxkUXJwTS1uc3BxZ3ltZlNqZkpLWWNVeDg1aEhhRGs4TmZZUXRHOExqLU9sOFhTQg?oc=5",
-      "pubDate": "2026-12-15T08:00:00.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "\"내년 성장률 높은데 금리 내리겠나… 환율은 박스권서 변동성 클 것\" 조선일보",
-      "importance": 5
-    },
-    {
-      "title": "축구 이어 야구·농구·골프도 현장처럼…삼성 AI TV, '스포츠 모드' 확대 - 라이센스뉴스",
-      "desc": "축구 이어 야구·농구·골프도 현장처럼…삼성 AI TV, '스포츠 모드' 확대 라이센스뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCVTZERk9Vb1RuUFZSZUplazBfLUViNVJCd1A1TXpyNkQ1cDFFVVNuaGtPLVpsV3M3TzZHa0g3X0hQa2JWLVA2MjJvUEpzNV9zeWtwWmNqa2FRQWFxaXZlVm1qY0kxa2FwQUtJ?oc=5",
-      "pubDate": "2026-12-15T00:30:20.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "축구 이어 야구·농구·골프도 현장처럼…삼성 AI TV, '스포츠 모드' 확대 라이센스뉴스",
-      "importance": 5
-    },
-    {
-      "title": "\"축구부터 야구·골프까지\"⋯삼성 AI TV, 스포츠 시청 경험 강화 - 아이뉴스24",
-      "desc": "\"축구부터 야구·골프까지\"⋯삼성 AI TV, 스포츠 시청 경험 강화 아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84elUyczFTOHdKR2VDNDhSbWtJemR0VENUN1NLdmVvdTdTN25fQXpYeDBLRXRtY1ZtZWRSZ2VWdFVlZ243Tk45Qm1NYw?oc=5",
-      "pubDate": "2026-12-14T23:55:44.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "\"축구부터 야구·골프까지\"⋯삼성 AI TV, 스포츠 시청 경험 강화 아이뉴스24",
-      "importance": 5
-    },
-    {
-      "title": "G20·페루 순방, 국제 협력과 연대 이끄는 한국 외교 - 오피니언 | 뉴스 - 대한민국 정책브리핑",
-      "desc": "G20·페루 순방, 국제 협력과 연대 이끄는 한국 외교 - 오피니언 | 뉴스 대한민국 정책브리핑",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QVzVWUnRkZTh0TkZJS3hWU0FxQTRmUEVacVhBQXJIakdsWmJyRlpEcnNRc3FIazMtb202RWdyOS1TV0FHMG1INmw5a29CZnZwbDZCT3lBMFhQTUVzRG5WNmNMWnhIbkNSdnNfVXBpYUdCOUZX?oc=5",
-      "pubDate": "2026-12-13T23:47:54.000Z",
-      "source": "Google 국제",
-      "cat": "국제",
-      "summary": "G20·페루 순방, 국제 협력과 연대 이끄는 한국 외교 - 오피니언 | 뉴스 대한민국 정책브리핑",
-      "importance": 5
-    },
-    {
-      "title": "[환율 전망] 연준의 추가 인상 시사, 오히려 달러는 약세 - KB Think",
-      "desc": "[환율 전망] 연준의 추가 인상 시사, 오히려 달러는 약세 KB Think",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pcV9sVmdPbzBjTkMyRW5mWE5mR0V2c2tSa1JXczR2cGRSWS1rYUM5RlkxQlpUejR3d0xrcW0yMWtuYllsNzJqeUFxRjFQYXlGVExuU2FDWWdjcU5WcFp2Xw?oc=5",
-      "pubDate": "2026-12-10T08:00:00.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "[환율 전망] 연준의 추가 인상 시사, 오히려 달러는 약세 KB Think",
-      "importance": 5
-    },
-    {
-      "title": "야구 김도영·축구 이동경, 동아스포츠대상 '올해의 선수' 선정 - 연합뉴스",
-      "desc": "야구 김도영·축구 이동경, 동아스포츠대상 '올해의 선수' 선정 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aejFUZWoyLUZSRGotVGZVeTVycHJXVm1BSEhVR2N5ZFRDNl9SVU5CZ0FTOGxIa3J0YlZvck1vZnAwd0ZlWm9xclUzblJ4VTJuN29NTjFGMDV1R0HSAWBBVV95cUxNYTRMWXZCdk8tR0w1TXR1aXk0RkFpZjNnT0l0c0dlcmdFdkoxaWR5bDJiSHhmZVR3cHRXZWNoM1dKNEJlWEd6S25lVkE5U3d2aHp2MVZDcVdCTzRfa1BlMTM?oc=5",
-      "pubDate": "2026-12-09T08:00:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "야구 김도영·축구 이동경, 동아스포츠대상 '올해의 선수' 선정 연합뉴스",
-      "importance": 5
-    },
-    {
-      "title": "야구 김도영·축구 이동경, 동아스포츠대상 '올해의 선수' - 뉴스핌",
-      "desc": "야구 김도영·축구 이동경, 동아스포츠대상 '올해의 선수' 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZZ1p5VFBYem5VMDI0dUJkNGZNazRTR1BDdjUzZzJZVjJDUU1QZHFFUng3amxaSFBTXzF1aXdzM1lGNVc5TkFjYzl2cnN3TU82N3hrS2xCVk0tX1J4?oc=5",
-      "pubDate": "2026-12-09T08:00:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "야구 김도영·축구 이동경, 동아스포츠대상 '올해의 선수' 뉴스핌",
-      "importance": 5
-    },
-    {
-      "title": "엔화의 추락…같은 길 걷는 日경제 - 한국경제",
-      "desc": "엔화의 추락…같은 길 걷는 日경제 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wQ19lUXVObHJ3Znp5NnpNWDgySDMyOTEwRDlfeGlIQjExRzNQMGRMVmE0MUdhQnh0WV9mQkVnckxDWWR6T252Ry0wOUhBNkNIb2FMOHpMZ3pmZw?oc=5",
-      "pubDate": "2026-12-09T08:00:00.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "엔화의 추락…같은 길 걷는 日경제 한국경제",
-      "importance": 5
-    },
-    {
-      "title": "[스포츠&라이프] 야구·축구, 이제는 `크리에이티브`하게 즐긴다 - 매일신문",
-      "desc": "[스포츠&라이프] 야구·축구, 이제는 `크리에이티브`하게 즐긴다 매일신문",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wemQ0OUVVc0ticUp4S3A3OWtINFo1T05McElTd1duaW9qTUZLVmJtUDlGeXdjWGdRNEZKZ3gzM3l2Q0VkU1RKVWw5RzhlMVNCZVZfdGRUUW1JU1JINVg4aHh3?oc=5",
-      "pubDate": "2026-12-04T08:00:00.000Z",
-      "source": "Google 스포츠",
-      "cat": "스포츠",
-      "summary": "[스포츠&라이프] 야구·축구, 이제는 `크리에이티브`하게 즐긴다 매일신문",
-      "importance": 5
-    },
-    {
-      "title": "2027년 연간 경제 및 금융시장 전망 : ‘All or Nothing’, 전쟁, 물가, 그리고 AI - KB Think",
-      "desc": "2027년 연간 경제 및 금융시장 전망 : ‘All or Nothing’, 전쟁, 물가, 그리고 AI KB Think",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WMUhoUXJMc29HaTNDWHNMWE9BRUx1QklCYjllTS1tbW5vVngwazZuVjM0c1JwV2NBcEFaRVRZdFpzVGotOHBiWnFoT3RaZ2hZUmNDRmZZcXdmRmFITVNQOVBzbzZsUQ?oc=5",
-      "pubDate": "2026-11-27T08:00:00.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "2027년 연간 경제 및 금융시장 전망 : ‘All or Nothing’, 전쟁, 물가, 그리고 AI KB Think",
-      "importance": 5
-    },
-    {
-      "title": "[책마을] 투자 고수는 달러와 금리를 본다 - 한국경제",
-      "desc": "[책마을] 투자 고수는 달러와 금리를 본다 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZWM5eVVDX09VcFFkQzdFQlFya3FLTjEtcW92TEMxOVJkZEZzdFA3X2Z1UnZIOS1FZEJKZ1BxbkxicEs3MDl0cDFscmNXa0hKdEo3WUNWaVY5QQ?oc=5",
-      "pubDate": "2026-11-06T08:00:00.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "[책마을] 투자 고수는 달러와 금리를 본다 한국경제",
-      "importance": 5
-    },
-    {
-      "title": "美 블루웨이브에 금융시장 요동…주가 폭락·환율 상승·국고채 금리 뚝 - 한국일보",
-      "desc": "美 블루웨이브에 금융시장 요동…주가 폭락·환율 상승·국고채 금리 뚝 한국일보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Uc0RNU0E3QkdBMmlGZ3ExdVQ3QTgxZGJYY3RNdDVDcmxUY2Q2U1hOelc2Xy1oNHNrREVkMmg2NDRMcy1Kd2RxTWJxSzJwY2ZvSkJkcFl4Rnh6U0lUeU5fVlMtaFNaWXgybmk5aGRB0gFzQVVfeXFMTWJIT3RXYklWdnFiVzFpUFM4WHpzbnNfdkxLSG5RWnhmX3lvRVFrOGN2V0wwNWtpQ05zWWRJdjhRTldkVGdYU0V1Sl9hTmR2ci1ud0g0aUc0azdFNnVna1ZnX19VQ1E1alF2Q0JJSzdZRldkbw?oc=5",
-      "pubDate": "2026-11-05T08:00:00.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "美 블루웨이브에 금융시장 요동…주가 폭락·환율 상승·국고채 금리 뚝 한국일보",
-      "importance": 5
-    },
-    {
-      "title": "[일문일답] 한은 총재 \"환율, 예측가능성 중요…주가, 실물경제에 영향\" - 연합뉴스",
-      "desc": "[일문일답] 한은 총재 \"환율, 예측가능성 중요…주가, 실물경제에 영향\" 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtbU51NzRDR0xwN1E0Vk96WTZSbEZpd2RyelEzUkhPNHkxTzF5VktBdU53MFgwZ2RWdzdYbmRPMHF3R1NhUDdHQlpuZXlxUUJ1M1ptNXdDSVotY3PSAWBBVV95cUxQZER5VW5rN2NJX25iUmdIM2ItTXliYlFOTjdiV0Z5UUlZeXdVVUVrbGt3aE9hWlQ3bUNEVW1Oa0JNNkJ6WWJLd3ZIUjh2MlFETFgwRF9HSUQ0N052UjVUcXA?oc=5",
-      "pubDate": "2026-10-22T07:00:00.000Z",
-      "source": "Google 경제",
-      "cat": "경제",
-      "summary": "[일문일답] 한은 총재 \"환율, 예측가능성 중요…주가, 실물경제에 영향\" 연합뉴스",
       "importance": 5
     }
   ]
